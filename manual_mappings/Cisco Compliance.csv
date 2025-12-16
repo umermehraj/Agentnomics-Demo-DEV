@@ -1,0 +1,11 @@
+Task,Description
+Lot Genealogy Traceability,"Track every lot of raw material, component, and finished product, linking them to specific production batches to ensure traceability and accountability in case of defects or recalls. Relevant for ISO 9001, IATF 16949, and FDA 21 CFR Part 11."
+Non-Conformance Tracking,"Log non-conformances in real time, categorize by severity, assign corrective actions, and track closure. Supports ISO 9001 and AS9100 compliance by documenting the resolution of product and process deviations."
+First Article Inspection (FAI) Management,"Ensure that new or modified products pass a rigorous first article inspection before production. Track FAI records, link to specific SKUs, and generate electronic certificates of conformance (CoC)."
+Audit Trail and Change Tracking,"Maintain a tamper-proof log of all changes to quality data, including user IDs, timestamps, and descriptions of modifications. Supports ISO 9001 and FDA 21 CFR Part 11 requirements for data integrity."
+Supplier Certification Tracking,"Monitor supplier certifications such as ISO 9001, REACH, RoHS, and conflict minerals reporting. Alert sourcing teams to expiring or missing certifications."
+Process Compliance Monitoring,"Verify that production steps are executed in the correct order, including inspections and approvals, and log any skipped steps or overrides as exceptions."
+Recall Readiness Assessment,Simulate recall scenarios by identifying affected lots based on defective components or materials and tracing their flow through production and distribution.
+Calibration Compliance,Track calibration schedules for equipment and verify that all measurements taken during production were within acceptable calibration windows.
+Data Integrity Checks,"Identify anomalies in electronic batch records, such as missing data, duplicate entries, or unauthorized edits, ensuring compliance with FDA data integrity guidelines."
+Compliance Scorecard,"Generate a compliance scorecard summarizing the number of non-conformances, open corrective actions, overdue FAI reports, and expiring certifications for each supplier or product line."

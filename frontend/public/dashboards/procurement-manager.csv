@@ -1,0 +1,4 @@
+UUID,Name,Description,Variables,Query
+7e8306f6-ce69-45e2-88c0-4b7ef3087133,Supplier Rating,Supplier Ratings by Price and Delivery Performance,,Rate all suppliers by price and delivery performance
+08325a99-bb0f-43b9-83fa-32267264c65b,Top 10 Suppliers by Spend,Show the top 10 suppliers with highest spend in the last 1 year,,"Show me top 10 suppliers by spend in the last 1 year, show as a pie chart"
+1b878e6f-2b16-41d6-bc5d-f1cdcea1f9d0,Industry Benchmarks,Benchmark supplier pricing and delivery against industry metrics,,"Benchmark supplier pricing and delivery against industry peers. call the chart ""Industry Benchmarks"""

@@ -1,0 +1,8 @@
+Category,Task,Description
+Rebate Margins,Identify customers with the highest shipped rebate quantities,Rank customers by total rebate-linked quantity shipped.
+Rebate Margins,Calculate average rebate per unit by product family,Calculate average rebate per unit by Product Family.
+Rebate Margins,Detect materials with inconsistent rebate rates across agreements,List materials with different rebate rates across multiple agreements.
+Rebate Margins,Group savings by fiscal quarter,Group total savings by FY QTR and show rebate contribution trends.
+Rebate Margins,Rank worst-case rebates by agreement or customer,List worst-case allocated rebates by Customer and Agreement.
+Rebate Margins,Compare allocated rebate vs. final price per material,Compare allocated rebate and final pricing per material for anomalies.
+Rebate Margins,Track rebate volume growth by customer over time,Track quarterly rebate volume growth per customer.

@@ -1,0 +1,480 @@
+Date,Menu Item,Units Sold,Total Sales ($),Shift
+2025-10-02,Qamaria Latte,15,109.25,Morning
+2025-10-02,Honeycomb Latte,49,243.74,Morning
+2025-10-02,Yemeni Cold Brew,30,217.45,Morning
+2025-10-02,Iced Qamaria,50,219.13,Morning
+2025-10-02,Cinnamon Latte,29,152.85,Afternoon
+2025-10-02,Iced Qamaria,25,176.76,Afternoon
+2025-10-02,Karak Tea,41,217.99,Afternoon
+2025-10-02,Adeni Chai,41,238.78,Afternoon
+2025-10-02,Mocha Delight,47,312.14,Afternoon
+2025-10-02,Black Coffee,43,304.75,Afternoon
+2025-10-02,Iced Matcha,42,217.5,Evening
+2025-10-02,Black Coffee,28,173.76,Evening
+2025-10-02,Adeni Chai,10,51.63,Evening
+2025-10-02,Yemeni Cold Brew,41,270.03,Evening
+2025-10-02,Honeycomb Latte,18,129.35,Evening
+2025-10-02,Karak Tea,49,274.72,Evening
+2025-10-02,Qamaria Latte,30,199.64,Evening
+2025-10-01,Qamaria Latte,35,182.85,Morning
+2025-10-01,Black Coffee,23,132.54,Morning
+2025-10-01,Adeni Chai,25,165.23,Morning
+2025-10-01,Yemeni Cold Brew,34,232.92,Morning
+2025-10-01,Qamaria Latte,43,290.37,Afternoon
+2025-10-01,Mocha Delight,39,181.7,Afternoon
+2025-10-01,Cinnamon Latte,41,172.29,Afternoon
+2025-10-01,Black Coffee,15,100.22,Afternoon
+2025-10-01,Honeycomb Latte,15,91.66,Afternoon
+2025-10-01,Iced Qamaria,31,137.52,Afternoon
+2025-10-01,Iced Qamaria,15,72.19,Evening
+2025-10-01,Qamaria Latte,49,295.73,Evening
+2025-10-01,Cinnamon Latte,26,193.16,Evening
+2025-10-01,Iced Matcha,21,87.83,Evening
+2025-09-30,Black Coffee,34,176.06,Morning
+2025-09-30,Adeni Chai,45,189.07,Morning
+2025-09-30,Yemeni Cold Brew,38,226.84,Morning
+2025-09-30,Karak Tea,18,124.21,Morning
+2025-09-30,Mocha Delight,21,132.42,Morning
+2025-09-30,Iced Qamaria,31,131.22,Afternoon
+2025-09-30,Cinnamon Latte,32,216.85,Afternoon
+2025-09-30,Qamaria Latte,43,206.57,Afternoon
+2025-09-30,Yemeni Cold Brew,14,103.09,Afternoon
+2025-09-30,Honeycomb Latte,28,204.8,Afternoon
+2025-09-30,Karak Tea,12,81.01,Afternoon
+2025-09-30,Black Coffee,17,116.08,Afternoon
+2025-09-30,Black Coffee,17,124.31,Evening
+2025-09-30,Iced Qamaria,32,206.94,Evening
+2025-09-30,Qamaria Latte,39,248.3,Evening
+2025-09-30,Cinnamon Latte,24,146.38,Evening
+2025-09-30,Adeni Chai,25,158.3,Evening
+2025-09-30,Iced Matcha,16,97.76,Evening
+2025-09-29,Yemeni Cold Brew,13,90.23,Morning
+2025-09-29,Iced Qamaria,11,80.42,Morning
+2025-09-29,Adeni Chai,15,106.19,Morning
+2025-09-29,Cinnamon Latte,35,176.14,Morning
+2025-09-29,Karak Tea,48,210.92,Morning
+2025-09-29,Mocha Delight,18,130.03,Morning
+2025-09-29,Iced Matcha,43,213.18,Morning
+2025-09-29,Iced Matcha,32,236.92,Afternoon
+2025-09-29,Qamaria Latte,34,216.18,Afternoon
+2025-09-29,Cinnamon Latte,12,52.75,Afternoon
+2025-09-29,Karak Tea,19,123.19,Afternoon
+2025-09-29,Mocha Delight,24,128.89,Afternoon
+2025-09-29,Yemeni Cold Brew,47,202.27,Evening
+2025-09-29,Honeycomb Latte,13,65.7,Evening
+2025-09-29,Qamaria Latte,18,111.7,Evening
+2025-09-29,Mocha Delight,41,173.23,Evening
+2025-09-29,Karak Tea,19,138.89,Evening
+2025-09-29,Iced Qamaria,33,144.85,Evening
+2025-09-28,Iced Qamaria,16,92.54,Morning
+2025-09-28,Cinnamon Latte,14,102.65,Morning
+2025-09-28,Adeni Chai,40,230.4,Morning
+2025-09-28,Karak Tea,28,205.1,Morning
+2025-09-28,Mocha Delight,19,120.85,Morning
+2025-09-28,Qamaria Latte,43,258.54,Afternoon
+2025-09-28,Black Coffee,41,207.31,Afternoon
+2025-09-28,Yemeni Cold Brew,20,145.86,Afternoon
+2025-09-28,Iced Qamaria,32,151.52,Afternoon
+2025-09-28,Honeycomb Latte,10,57.77,Evening
+2025-09-28,Qamaria Latte,31,166.83,Evening
+2025-09-28,Cinnamon Latte,36,259.03,Evening
+2025-09-28,Mocha Delight,25,107.17,Evening
+2025-09-27,Iced Matcha,47,336.98,Morning
+2025-09-27,Iced Qamaria,42,205.73,Morning
+2025-09-27,Yemeni Cold Brew,41,220.78,Morning
+2025-09-27,Adeni Chai,12,79.23,Morning
+2025-09-27,Qamaria Latte,35,228.26,Morning
+2025-09-27,Qamaria Latte,19,101.79,Afternoon
+2025-09-27,Black Coffee,21,102.76,Afternoon
+2025-09-27,Honeycomb Latte,12,87.82,Afternoon
+2025-09-27,Karak Tea,42,250.63,Afternoon
+2025-09-27,Iced Qamaria,49,215.75,Afternoon
+2025-09-27,Adeni Chai,17,69.05,Afternoon
+2025-09-27,Yemeni Cold Brew,15,106.51,Afternoon
+2025-09-27,Mocha Delight,48,249.84,Evening
+2025-09-27,Cinnamon Latte,19,79.72,Evening
+2025-09-27,Black Coffee,25,115.88,Evening
+2025-09-27,Karak Tea,34,213.67,Evening
+2025-09-26,Black Coffee,19,93.71,Morning
+2025-09-26,Yemeni Cold Brew,28,132.17,Morning
+2025-09-26,Karak Tea,29,155.73,Morning
+2025-09-26,Iced Matcha,50,348.54,Morning
+2025-09-26,Cinnamon Latte,41,263.12,Morning
+2025-09-26,Adeni Chai,18,90.32,Morning
+2025-09-26,Qamaria Latte,21,123.58,Afternoon
+2025-09-26,Iced Qamaria,50,283.46,Afternoon
+2025-09-26,Iced Matcha,17,100.4,Afternoon
+2025-09-26,Karak Tea,26,141.11,Afternoon
+2025-09-26,Cinnamon Latte,40,219.54,Afternoon
+2025-09-26,Adeni Chai,48,208.07,Afternoon
+2025-09-26,Yemeni Cold Brew,11,48.31,Afternoon
+2025-09-26,Karak Tea,24,99.91,Evening
+2025-09-26,Mocha Delight,12,50.48,Evening
+2025-09-26,Honeycomb Latte,49,240.43,Evening
+2025-09-26,Iced Qamaria,24,171.47,Evening
+2025-09-26,Adeni Chai,29,168.19,Evening
+2025-09-26,Qamaria Latte,21,110.48,Evening
+2025-09-25,Qamaria Latte,25,141.79,Morning
+2025-09-25,Cinnamon Latte,19,130.66,Morning
+2025-09-25,Yemeni Cold Brew,27,113.31,Morning
+2025-09-25,Iced Qamaria,24,142.89,Morning
+2025-09-25,Honeycomb Latte,45,306.52,Morning
+2025-09-25,Adeni Chai,21,113.18,Afternoon
+2025-09-25,Black Coffee,47,224.59,Afternoon
+2025-09-25,Honeycomb Latte,15,93.11,Afternoon
+2025-09-25,Mocha Delight,31,166.93,Afternoon
+2025-09-25,Cinnamon Latte,30,152.05,Afternoon
+2025-09-25,Qamaria Latte,47,234.04,Afternoon
+2025-09-25,Yemeni Cold Brew,41,253.92,Afternoon
+2025-09-25,Honeycomb Latte,11,64.55,Evening
+2025-09-25,Iced Qamaria,15,102.92,Evening
+2025-09-25,Black Coffee,16,112.43,Evening
+2025-09-25,Karak Tea,50,210.63,Evening
+2025-09-25,Iced Matcha,44,274.73,Evening
+2025-09-25,Mocha Delight,23,161.66,Evening
+2025-09-25,Qamaria Latte,31,125.22,Evening
+2025-09-24,Yemeni Cold Brew,33,159.97,Morning
+2025-09-24,Black Coffee,21,144.2,Morning
+2025-09-24,Honeycomb Latte,43,245.9,Morning
+2025-09-24,Qamaria Latte,46,343.7,Morning
+2025-09-24,Iced Qamaria,26,160.68,Morning
+2025-09-24,Iced Matcha,12,63.54,Afternoon
+2025-09-24,Karak Tea,23,98.77,Afternoon
+2025-09-24,Cinnamon Latte,10,42.22,Afternoon
+2025-09-24,Iced Qamaria,20,136.72,Afternoon
+2025-09-24,Qamaria Latte,17,83.66,Afternoon
+2025-09-24,Adeni Chai,45,310.24,Afternoon
+2025-09-24,Mocha Delight,24,153.63,Afternoon
+2025-09-24,Iced Qamaria,40,221.68,Evening
+2025-09-24,Yemeni Cold Brew,33,234.15,Evening
+2025-09-24,Honeycomb Latte,39,200.9,Evening
+2025-09-24,Karak Tea,37,245.33,Evening
+2025-09-24,Qamaria Latte,37,172.15,Evening
+2025-09-24,Cinnamon Latte,47,294.83,Evening
+2025-09-23,Honeycomb Latte,41,173.66,Morning
+2025-09-23,Adeni Chai,43,275.36,Morning
+2025-09-23,Yemeni Cold Brew,13,91.54,Morning
+2025-09-23,Iced Qamaria,14,58.17,Morning
+2025-09-23,Qamaria Latte,16,113.16,Morning
+2025-09-23,Black Coffee,32,186.43,Morning
+2025-09-23,Black Coffee,30,171.03,Afternoon
+2025-09-23,Adeni Chai,43,316.36,Afternoon
+2025-09-23,Iced Qamaria,32,239.57,Afternoon
+2025-09-23,Cinnamon Latte,11,47.55,Afternoon
+2025-09-23,Mocha Delight,15,92.61,Afternoon
+2025-09-23,Karak Tea,31,204.21,Afternoon
+2025-09-23,Karak Tea,25,175.98,Evening
+2025-09-23,Iced Qamaria,27,170.8,Evening
+2025-09-23,Iced Matcha,43,299.65,Evening
+2025-09-23,Qamaria Latte,32,214.14,Evening
+2025-09-23,Honeycomb Latte,34,137.66,Evening
+2025-09-23,Mocha Delight,39,171.14,Evening
+2025-09-23,Adeni Chai,49,350.5,Evening
+2025-09-22,Honeycomb Latte,29,183.18,Morning
+2025-09-22,Karak Tea,50,317.25,Morning
+2025-09-22,Qamaria Latte,14,68.47,Morning
+2025-09-22,Black Coffee,33,206.64,Morning
+2025-09-22,Yemeni Cold Brew,17,81.79,Morning
+2025-09-22,Iced Qamaria,17,117.5,Morning
+2025-09-22,Adeni Chai,27,198.78,Morning
+2025-09-22,Iced Qamaria,20,115.1,Afternoon
+2025-09-22,Black Coffee,22,143.98,Afternoon
+2025-09-22,Honeycomb Latte,46,287.13,Afternoon
+2025-09-22,Cinnamon Latte,49,249.04,Afternoon
+2025-09-22,Karak Tea,23,135.32,Evening
+2025-09-22,Cinnamon Latte,50,374.2,Evening
+2025-09-22,Yemeni Cold Brew,24,146.61,Evening
+2025-09-22,Honeycomb Latte,28,166.43,Evening
+2025-09-22,Black Coffee,17,119.41,Evening
+2025-09-21,Iced Matcha,25,117.16,Morning
+2025-09-21,Honeycomb Latte,50,311.32,Morning
+2025-09-21,Yemeni Cold Brew,37,233.26,Morning
+2025-09-21,Karak Tea,15,89.12,Morning
+2025-09-21,Mocha Delight,12,80.77,Morning
+2025-09-21,Adeni Chai,39,208.99,Morning
+2025-09-21,Iced Qamaria,27,122.49,Morning
+2025-09-21,Yemeni Cold Brew,26,176.89,Afternoon
+2025-09-21,Karak Tea,41,221.34,Afternoon
+2025-09-21,Adeni Chai,29,122.81,Afternoon
+2025-09-21,Iced Matcha,48,199.48,Afternoon
+2025-09-21,Black Coffee,23,135.87,Afternoon
+2025-09-21,Mocha Delight,36,210.59,Afternoon
+2025-09-21,Black Coffee,22,153.79,Evening
+2025-09-21,Yemeni Cold Brew,35,141.76,Evening
+2025-09-21,Iced Matcha,24,148.62,Evening
+2025-09-21,Qamaria Latte,13,53.28,Evening
+2025-09-21,Cinnamon Latte,16,82.67,Evening
+2025-09-20,Honeycomb Latte,31,208.81,Morning
+2025-09-20,Adeni Chai,35,212.83,Morning
+2025-09-20,Qamaria Latte,36,248.78,Morning
+2025-09-20,Black Coffee,14,88.13,Morning
+2025-09-20,Iced Matcha,46,212.45,Morning
+2025-09-20,Cinnamon Latte,27,153.59,Morning
+2025-09-20,Iced Qamaria,42,296.04,Afternoon
+2025-09-20,Yemeni Cold Brew,36,167.4,Afternoon
+2025-09-20,Black Coffee,30,165.93,Afternoon
+2025-09-20,Qamaria Latte,41,220.11,Afternoon
+2025-09-20,Adeni Chai,10,74.39,Afternoon
+2025-09-20,Cinnamon Latte,32,169.41,Afternoon
+2025-09-20,Adeni Chai,15,69.75,Evening
+2025-09-20,Karak Tea,21,141.74,Evening
+2025-09-20,Iced Matcha,48,300.38,Evening
+2025-09-20,Honeycomb Latte,49,356.1,Evening
+2025-09-19,Iced Matcha,43,261.69,Morning
+2025-09-19,Mocha Delight,35,261.13,Morning
+2025-09-19,Qamaria Latte,27,136.46,Morning
+2025-09-19,Black Coffee,16,110.15,Morning
+2025-09-19,Honeycomb Latte,45,317.54,Morning
+2025-09-19,Karak Tea,33,221.59,Morning
+2025-09-19,Iced Qamaria,27,111.51,Afternoon
+2025-09-19,Yemeni Cold Brew,40,199.45,Afternoon
+2025-09-19,Adeni Chai,11,51.38,Afternoon
+2025-09-19,Karak Tea,17,97.4,Afternoon
+2025-09-19,Adeni Chai,35,252.92,Evening
+2025-09-19,Yemeni Cold Brew,27,159.33,Evening
+2025-09-19,Iced Qamaria,28,113.43,Evening
+2025-09-19,Black Coffee,18,130.99,Evening
+2025-09-19,Karak Tea,21,113.78,Evening
+2025-09-18,Black Coffee,24,145.49,Morning
+2025-09-18,Honeycomb Latte,38,248.08,Morning
+2025-09-18,Karak Tea,23,102.91,Morning
+2025-09-18,Mocha Delight,30,222.02,Morning
+2025-09-18,Adeni Chai,29,150.99,Morning
+2025-09-18,Cinnamon Latte,44,245.82,Morning
+2025-09-18,Iced Qamaria,15,63.3,Afternoon
+2025-09-18,Mocha Delight,41,250.14,Afternoon
+2025-09-18,Iced Matcha,28,165.78,Afternoon
+2025-09-18,Cinnamon Latte,44,237.4,Afternoon
+2025-09-18,Black Coffee,43,189.46,Afternoon
+2025-09-18,Mocha Delight,24,160.27,Evening
+2025-09-18,Adeni Chai,20,114.28,Evening
+2025-09-18,Qamaria Latte,22,155.67,Evening
+2025-09-18,Honeycomb Latte,32,174.99,Evening
+2025-09-18,Iced Matcha,24,157.04,Evening
+2025-09-18,Iced Qamaria,41,299.65,Evening
+2025-09-18,Yemeni Cold Brew,26,187.49,Evening
+2025-09-17,Yemeni Cold Brew,29,137.66,Morning
+2025-09-17,Adeni Chai,34,224.89,Morning
+2025-09-17,Mocha Delight,18,80.83,Morning
+2025-09-17,Iced Qamaria,40,208.8,Morning
+2025-09-17,Honeycomb Latte,24,121.99,Morning
+2025-09-17,Mocha Delight,14,85.27,Afternoon
+2025-09-17,Cinnamon Latte,15,64.54,Afternoon
+2025-09-17,Honeycomb Latte,26,179.1,Afternoon
+2025-09-17,Yemeni Cold Brew,17,86.58,Afternoon
+2025-09-17,Adeni Chai,11,62.75,Afternoon
+2025-09-17,Black Coffee,45,273.07,Afternoon
+2025-09-17,Karak Tea,31,166.37,Evening
+2025-09-17,Iced Qamaria,38,243.71,Evening
+2025-09-17,Yemeni Cold Brew,23,121.25,Evening
+2025-09-17,Adeni Chai,34,182.91,Evening
+2025-09-16,Qamaria Latte,33,169.17,Morning
+2025-09-16,Iced Matcha,27,147.1,Morning
+2025-09-16,Yemeni Cold Brew,41,182.69,Morning
+2025-09-16,Adeni Chai,28,162.32,Morning
+2025-09-16,Honeycomb Latte,38,195.46,Morning
+2025-09-16,Karak Tea,17,106.23,Morning
+2025-09-16,Iced Qamaria,29,147.67,Morning
+2025-09-16,Karak Tea,23,123.41,Afternoon
+2025-09-16,Qamaria Latte,50,269.72,Afternoon
+2025-09-16,Iced Matcha,22,129.65,Afternoon
+2025-09-16,Yemeni Cold Brew,23,136.87,Afternoon
+2025-09-16,Adeni Chai,49,208.08,Afternoon
+2025-09-16,Honeycomb Latte,28,161.26,Evening
+2025-09-16,Karak Tea,26,163.62,Evening
+2025-09-16,Iced Qamaria,19,97.23,Evening
+2025-09-16,Black Coffee,30,143.15,Evening
+2025-09-16,Qamaria Latte,19,135.25,Evening
+2025-09-16,Iced Matcha,41,256.05,Evening
+2025-09-15,Iced Matcha,14,75.13,Morning
+2025-09-15,Mocha Delight,14,87.19,Morning
+2025-09-15,Qamaria Latte,24,159.43,Morning
+2025-09-15,Adeni Chai,25,171.62,Morning
+2025-09-15,Honeycomb Latte,28,122.83,Morning
+2025-09-15,Iced Qamaria,30,177.11,Afternoon
+2025-09-15,Mocha Delight,28,166.79,Afternoon
+2025-09-15,Yemeni Cold Brew,21,130.84,Afternoon
+2025-09-15,Black Coffee,29,155.99,Afternoon
+2025-09-15,Honeycomb Latte,26,143.92,Afternoon
+2025-09-15,Iced Matcha,42,262.27,Evening
+2025-09-15,Honeycomb Latte,26,152.12,Evening
+2025-09-15,Mocha Delight,12,53.41,Evening
+2025-09-15,Black Coffee,27,166.38,Evening
+2025-09-15,Qamaria Latte,19,123.85,Evening
+2025-09-14,Karak Tea,29,165.93,Morning
+2025-09-14,Black Coffee,25,174.8,Morning
+2025-09-14,Qamaria Latte,11,65.51,Morning
+2025-09-14,Cinnamon Latte,25,121.95,Morning
+2025-09-14,Mocha Delight,38,155.02,Morning
+2025-09-14,Adeni Chai,12,74.76,Morning
+2025-09-14,Iced Matcha,33,244.38,Morning
+2025-09-14,Cinnamon Latte,49,318.35,Afternoon
+2025-09-14,Adeni Chai,15,95.74,Afternoon
+2025-09-14,Mocha Delight,32,164.86,Afternoon
+2025-09-14,Yemeni Cold Brew,37,226.11,Afternoon
+2025-09-14,Iced Qamaria,42,264.83,Afternoon
+2025-09-14,Iced Matcha,48,292.54,Afternoon
+2025-09-14,Iced Qamaria,20,131.19,Evening
+2025-09-14,Honeycomb Latte,37,243.82,Evening
+2025-09-14,Cinnamon Latte,10,72.72,Evening
+2025-09-14,Black Coffee,50,322.73,Evening
+2025-09-14,Adeni Chai,13,90.9,Evening
+2025-09-14,Iced Matcha,45,325.2,Evening
+2025-09-13,Cinnamon Latte,49,366.43,Morning
+2025-09-13,Yemeni Cold Brew,13,84.11,Morning
+2025-09-13,Qamaria Latte,32,198.59,Morning
+2025-09-13,Iced Matcha,13,74.87,Morning
+2025-09-13,Black Coffee,50,282.21,Morning
+2025-09-13,Black Coffee,10,40.88,Afternoon
+2025-09-13,Qamaria Latte,45,297.23,Afternoon
+2025-09-13,Iced Matcha,11,69.77,Afternoon
+2025-09-13,Iced Qamaria,33,241.77,Afternoon
+2025-09-13,Yemeni Cold Brew,47,202.82,Afternoon
+2025-09-13,Karak Tea,26,135.83,Afternoon
+2025-09-13,Cinnamon Latte,36,230.76,Afternoon
+2025-09-13,Black Coffee,23,143.86,Evening
+2025-09-13,Qamaria Latte,50,270.73,Evening
+2025-09-13,Iced Qamaria,13,97.45,Evening
+2025-09-13,Yemeni Cold Brew,26,152.25,Evening
+2025-09-13,Mocha Delight,23,124.59,Evening
+2025-09-13,Karak Tea,16,85.36,Evening
+2025-09-13,Adeni Chai,42,204.78,Evening
+2025-09-12,Qamaria Latte,32,159.12,Morning
+2025-09-12,Black Coffee,31,125.79,Morning
+2025-09-12,Cinnamon Latte,18,109.56,Morning
+2025-09-12,Adeni Chai,15,68.22,Morning
+2025-09-12,Honeycomb Latte,46,317.13,Morning
+2025-09-12,Karak Tea,18,79.57,Morning
+2025-09-12,Iced Qamaria,50,328.81,Morning
+2025-09-12,Cinnamon Latte,43,298.11,Afternoon
+2025-09-12,Adeni Chai,25,129.47,Afternoon
+2025-09-12,Iced Qamaria,16,95.31,Afternoon
+2025-09-12,Black Coffee,12,86.91,Afternoon
+2025-09-12,Honeycomb Latte,45,219.18,Afternoon
+2025-09-12,Qamaria Latte,25,162.13,Evening
+2025-09-12,Karak Tea,14,81.86,Evening
+2025-09-12,Honeycomb Latte,33,191.62,Evening
+2025-09-12,Adeni Chai,40,165.08,Evening
+2025-09-12,Iced Matcha,23,146.24,Evening
+2025-09-11,Iced Qamaria,11,44.17,Morning
+2025-09-11,Karak Tea,50,246.79,Morning
+2025-09-11,Cinnamon Latte,26,117.3,Morning
+2025-09-11,Adeni Chai,41,176.6,Morning
+2025-09-11,Honeycomb Latte,34,143.19,Morning
+2025-09-11,Black Coffee,11,78.68,Morning
+2025-09-11,Yemeni Cold Brew,49,209.33,Morning
+2025-09-11,Karak Tea,34,201.62,Afternoon
+2025-09-11,Honeycomb Latte,13,62.96,Afternoon
+2025-09-11,Yemeni Cold Brew,19,139.53,Afternoon
+2025-09-11,Iced Matcha,50,207.98,Afternoon
+2025-09-11,Iced Qamaria,25,161.23,Afternoon
+2025-09-11,Adeni Chai,10,43.2,Afternoon
+2025-09-11,Qamaria Latte,31,207.95,Afternoon
+2025-09-11,Qamaria Latte,27,157.53,Evening
+2025-09-11,Iced Qamaria,45,183.64,Evening
+2025-09-11,Black Coffee,30,194.45,Evening
+2025-09-11,Karak Tea,44,318.39,Evening
+2025-09-11,Yemeni Cold Brew,46,227.18,Evening
+2025-09-10,Adeni Chai,37,240.6,Morning
+2025-09-10,Qamaria Latte,26,128.56,Morning
+2025-09-10,Black Coffee,36,178.61,Morning
+2025-09-10,Yemeni Cold Brew,26,121.97,Morning
+2025-09-10,Karak Tea,45,180.3,Morning
+2025-09-10,Karak Tea,27,137.02,Afternoon
+2025-09-10,Adeni Chai,11,61.04,Afternoon
+2025-09-10,Mocha Delight,26,141.68,Afternoon
+2025-09-10,Yemeni Cold Brew,31,127.6,Afternoon
+2025-09-10,Iced Matcha,26,104.88,Afternoon
+2025-09-10,Black Coffee,25,100.55,Afternoon
+2025-09-10,Cinnamon Latte,27,154.03,Afternoon
+2025-09-10,Iced Qamaria,25,140.63,Evening
+2025-09-10,Honeycomb Latte,42,199.77,Evening
+2025-09-10,Adeni Chai,26,183.06,Evening
+2025-09-10,Iced Matcha,44,176.88,Evening
+2025-09-10,Mocha Delight,39,233.69,Evening
+2025-09-10,Qamaria Latte,42,211.21,Evening
+2025-09-10,Cinnamon Latte,36,230.89,Evening
+2025-09-09,Karak Tea,13,94.82,Morning
+2025-09-09,Mocha Delight,25,185.35,Morning
+2025-09-09,Iced Qamaria,44,194.45,Morning
+2025-09-09,Cinnamon Latte,25,143.34,Morning
+2025-09-09,Yemeni Cold Brew,32,162.03,Morning
+2025-09-09,Qamaria Latte,40,259.2,Morning
+2025-09-09,Qamaria Latte,14,82.37,Afternoon
+2025-09-09,Iced Matcha,26,139.92,Afternoon
+2025-09-09,Honeycomb Latte,37,148.15,Afternoon
+2025-09-09,Iced Qamaria,44,283.58,Afternoon
+2025-09-09,Mocha Delight,22,93.93,Afternoon
+2025-09-09,Honeycomb Latte,25,101.98,Evening
+2025-09-09,Mocha Delight,29,173.49,Evening
+2025-09-09,Qamaria Latte,18,107.81,Evening
+2025-09-09,Black Coffee,49,357.22,Evening
+2025-09-08,Adeni Chai,50,208.07,Morning
+2025-09-08,Black Coffee,43,245.65,Morning
+2025-09-08,Iced Matcha,12,48.47,Morning
+2025-09-08,Karak Tea,11,61.21,Morning
+2025-09-08,Honeycomb Latte,25,104.36,Morning
+2025-09-08,Mocha Delight,27,142.26,Morning
+2025-09-08,Qamaria Latte,20,112.24,Morning
+2025-09-08,Adeni Chai,15,98.29,Afternoon
+2025-09-08,Yemeni Cold Brew,31,141.84,Afternoon
+2025-09-08,Karak Tea,20,137.58,Afternoon
+2025-09-08,Honeycomb Latte,22,97.66,Afternoon
+2025-09-08,Mocha Delight,41,189.31,Afternoon
+2025-09-08,Cinnamon Latte,27,161.57,Afternoon
+2025-09-08,Qamaria Latte,43,211.22,Afternoon
+2025-09-08,Mocha Delight,40,253.73,Evening
+2025-09-08,Honeycomb Latte,44,219.79,Evening
+2025-09-08,Yemeni Cold Brew,43,278.78,Evening
+2025-09-08,Adeni Chai,49,257.4,Evening
+2025-09-08,Iced Qamaria,43,177.65,Evening
+2025-09-08,Cinnamon Latte,19,107.84,Evening
+2025-09-07,Karak Tea,41,304.17,Morning
+2025-09-07,Honeycomb Latte,41,208.4,Morning
+2025-09-07,Adeni Chai,21,127.75,Morning
+2025-09-07,Qamaria Latte,20,130.72,Morning
+2025-09-07,Iced Qamaria,41,171.54,Morning
+2025-09-07,Iced Matcha,40,282.54,Morning
+2025-09-07,Karak Tea,17,73.9,Afternoon
+2025-09-07,Iced Qamaria,24,118.26,Afternoon
+2025-09-07,Adeni Chai,29,202.93,Afternoon
+2025-09-07,Mocha Delight,39,176.11,Afternoon
+2025-09-07,Black Coffee,20,83.68,Afternoon
+2025-09-07,Qamaria Latte,27,141.39,Afternoon
+2025-09-07,Iced Matcha,16,109.66,Afternoon
+2025-09-07,Qamaria Latte,45,206.01,Evening
+2025-09-07,Iced Qamaria,12,63.02,Evening
+2025-09-07,Black Coffee,17,121.53,Evening
+2025-09-07,Karak Tea,43,271.71,Evening
+2025-09-07,Honeycomb Latte,22,105.57,Evening
+2025-09-06,Karak Tea,46,185.58,Morning
+2025-09-06,Honeycomb Latte,50,254.73,Morning
+2025-09-06,Yemeni Cold Brew,13,53.43,Morning
+2025-09-06,Qamaria Latte,40,210.32,Morning
+2025-09-06,Adeni Chai,30,193.46,Morning
+2025-09-06,Iced Qamaria,11,72.45,Morning
+2025-09-06,Black Coffee,43,316.05,Morning
+2025-09-06,Cinnamon Latte,39,283.44,Afternoon
+2025-09-06,Honeycomb Latte,11,49.11,Afternoon
+2025-09-06,Iced Qamaria,20,145.13,Afternoon
+2025-09-06,Black Coffee,47,321.75,Afternoon
+2025-09-06,Iced Qamaria,26,110.07,Evening
+2025-09-06,Honeycomb Latte,35,187.22,Evening
+2025-09-06,Mocha Delight,39,223.32,Evening
+2025-09-06,Adeni Chai,42,187.86,Evening
+2025-09-06,Karak Tea,10,51.33,Evening
+2025-09-05,Karak Tea,20,137.37,Morning
+2025-09-05,Honeycomb Latte,44,270.85,Morning
+2025-09-05,Adeni Chai,35,152.15,Morning
+2025-09-05,Yemeni Cold Brew,50,237.62,Morning
+2025-09-05,Yemeni Cold Brew,23,122.44,Afternoon
+2025-09-05,Qamaria Latte,22,114.96,Afternoon
+2025-09-05,Iced Qamaria,12,59.0,Afternoon
+2025-09-05,Black Coffee,45,289.44,Afternoon
+2025-09-05,Iced Matcha,38,245.82,Afternoon
+2025-09-05,Adeni Chai,38,225.88,Afternoon
+2025-09-05,Iced Qamaria,25,119.13,Evening
+2025-09-05,Karak Tea,11,54.92,Evening
+2025-09-05,Honeycomb Latte,46,248.3,Evening
+2025-09-05,Adeni Chai,17,78.57,Evening
+2025-09-05,Qamaria Latte,28,114.05,Evening

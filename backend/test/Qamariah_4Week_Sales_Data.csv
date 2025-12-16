@@ -1,0 +1,645 @@
+Date,MenuItem,QuantitySold,UnitPrice,TotalSales
+2025-08-28,Qamaria Latte,35,6.2,217.0
+2025-08-28,Matcha Latte,20,5.4,108.0
+2025-08-28,Cappuccino,31,4.86,150.66
+2025-08-28,Pistachio Latte,33,6.49,214.17
+2025-08-28,Mocha Latte,16,3.55,56.8
+2025-08-28,Latte,38,3.78,143.64
+2025-08-28,Cortado,35,5.58,195.3
+2025-08-28,Turkish Coffee,15,4.25,63.75
+2025-08-28,Americano,32,5.96,190.72
+2025-08-28,Espresso,35,4.01,140.35
+2025-08-28,Caramel Macchiato,35,6.15,215.25
+2025-08-28,Adeni Chai Latte,6,3.81,22.86
+2025-08-28,Iced Qamaria Latte,17,6.07,103.19
+2025-08-28,Iced Pistachio Latte,40,4.62,184.8
+2025-08-28,Iced Matcha Latte,20,6.49,129.8
+2025-08-28,Iced Americano,19,5.0,95.0
+2025-08-28,Iced Mocha Latte,14,4.18,58.52
+2025-08-28,Iced Caramel Macchiato,16,5.06,80.96
+2025-08-28,Adeni Tea,34,3.87,131.58
+2025-08-28,Mufawaar,14,5.69,79.66
+2025-08-28,Marib,11,5.74,63.14
+2025-08-28,Sana'a,34,5.43,184.62
+2025-08-28,Juban,15,6.12,91.8
+2025-08-29,Qamaria Latte,10,4.73,47.3
+2025-08-29,Matcha Latte,5,5.97,29.85
+2025-08-29,Cappuccino,34,5.77,196.18
+2025-08-29,Pistachio Latte,21,3.82,80.22
+2025-08-29,Mocha Latte,22,4.66,102.52
+2025-08-29,Latte,37,3.88,143.56
+2025-08-29,Cortado,28,6.47,181.16
+2025-08-29,Turkish Coffee,36,5.74,206.64
+2025-08-29,Americano,11,3.55,39.05
+2025-08-29,Espresso,28,6.12,171.36
+2025-08-29,Caramel Macchiato,14,3.87,54.18
+2025-08-29,Adeni Chai Latte,10,5.97,59.7
+2025-08-29,Iced Qamaria Latte,37,3.96,146.52
+2025-08-29,Iced Pistachio Latte,17,5.25,89.25
+2025-08-29,Iced Matcha Latte,18,4.85,87.3
+2025-08-29,Iced Americano,31,5.29,163.99
+2025-08-29,Iced Mocha Latte,13,5.12,66.56
+2025-08-29,Iced Caramel Macchiato,14,4.07,56.98
+2025-08-29,Adeni Tea,22,5.54,121.88
+2025-08-29,Mufawaar,8,4.91,39.28
+2025-08-29,Marib,12,5.85,70.2
+2025-08-29,Sana'a,10,4.02,40.2
+2025-08-29,Juban,16,4.91,78.56
+2025-08-30,Qamaria Latte,34,6.3,214.2
+2025-08-30,Matcha Latte,35,5.26,184.1
+2025-08-30,Cappuccino,9,6.22,55.98
+2025-08-30,Pistachio Latte,8,6.45,51.6
+2025-08-30,Mocha Latte,28,6.41,179.48
+2025-08-30,Latte,39,6.45,251.55
+2025-08-30,Cortado,12,6.42,77.04
+2025-08-30,Turkish Coffee,33,6.19,204.27
+2025-08-30,Americano,31,5.04,156.24
+2025-08-30,Espresso,7,3.56,24.92
+2025-08-30,Caramel Macchiato,21,4.95,103.95
+2025-08-30,Adeni Chai Latte,25,5.68,142.0
+2025-08-30,Iced Qamaria Latte,19,4.11,78.09
+2025-08-30,Iced Pistachio Latte,27,4.86,131.22
+2025-08-30,Iced Matcha Latte,23,4.3,98.9
+2025-08-30,Iced Americano,13,4.44,57.72
+2025-08-30,Iced Mocha Latte,17,5.29,89.93
+2025-08-30,Iced Caramel Macchiato,31,4.15,128.65
+2025-08-30,Adeni Tea,16,3.77,60.32
+2025-08-30,Mufawaar,11,5.93,65.23
+2025-08-30,Marib,15,3.59,53.85
+2025-08-30,Sana'a,13,4.81,62.53
+2025-08-30,Juban,34,4.75,161.5
+2025-08-31,Qamaria Latte,34,3.63,123.42
+2025-08-31,Matcha Latte,33,5.32,175.56
+2025-08-31,Cappuccino,5,4.75,23.75
+2025-08-31,Pistachio Latte,22,4.3,94.6
+2025-08-31,Mocha Latte,40,5.21,208.4
+2025-08-31,Latte,25,5.96,149.0
+2025-08-31,Cortado,9,5.52,49.68
+2025-08-31,Turkish Coffee,6,5.42,32.52
+2025-08-31,Americano,26,3.63,94.38
+2025-08-31,Espresso,11,4.94,54.34
+2025-08-31,Caramel Macchiato,38,3.85,146.3
+2025-08-31,Adeni Chai Latte,38,6.05,229.9
+2025-08-31,Iced Qamaria Latte,22,4.15,91.3
+2025-08-31,Iced Pistachio Latte,27,4.26,115.02
+2025-08-31,Iced Matcha Latte,17,6.05,102.85
+2025-08-31,Iced Americano,16,5.99,95.84
+2025-08-31,Iced Mocha Latte,5,5.68,28.4
+2025-08-31,Iced Caramel Macchiato,34,5.14,174.76
+2025-08-31,Adeni Tea,21,4.81,101.01
+2025-08-31,Mufawaar,26,4.83,125.58
+2025-08-31,Marib,36,6.19,222.84
+2025-08-31,Sana'a,23,4.49,103.27
+2025-08-31,Juban,40,5.69,227.6
+2025-09-01,Qamaria Latte,31,6.21,192.51
+2025-09-01,Matcha Latte,26,5.78,150.28
+2025-09-01,Cappuccino,10,4.24,42.4
+2025-09-01,Pistachio Latte,30,4.92,147.6
+2025-09-01,Mocha Latte,5,5.25,26.25
+2025-09-01,Latte,36,5.53,199.08
+2025-09-01,Cortado,5,3.56,17.8
+2025-09-01,Turkish Coffee,33,5.32,175.56
+2025-09-01,Americano,21,5.65,118.65
+2025-09-01,Espresso,30,5.95,178.5
+2025-09-01,Caramel Macchiato,21,4.38,91.98
+2025-09-01,Adeni Chai Latte,8,4.12,32.96
+2025-09-01,Iced Qamaria Latte,24,5.01,120.24
+2025-09-01,Iced Pistachio Latte,31,4.13,128.03
+2025-09-01,Iced Matcha Latte,29,5.89,170.81
+2025-09-01,Iced Americano,10,5.55,55.5
+2025-09-01,Iced Mocha Latte,38,5.21,197.98
+2025-09-01,Iced Caramel Macchiato,29,3.72,107.88
+2025-09-01,Adeni Tea,39,3.61,140.79
+2025-09-01,Mufawaar,15,5.87,88.05
+2025-09-01,Marib,29,4.37,126.73
+2025-09-01,Sana'a,27,5.14,138.78
+2025-09-01,Juban,29,5.8,168.2
+2025-09-02,Qamaria Latte,11,3.77,41.47
+2025-09-02,Matcha Latte,34,3.65,124.1
+2025-09-02,Cappuccino,25,4.59,114.75
+2025-09-02,Pistachio Latte,21,3.78,79.38
+2025-09-02,Mocha Latte,36,4.41,158.76
+2025-09-02,Latte,20,3.92,78.4
+2025-09-02,Cortado,26,5.12,133.12
+2025-09-02,Turkish Coffee,26,5.5,143.0
+2025-09-02,Americano,31,3.67,113.77
+2025-09-02,Espresso,38,5.69,216.22
+2025-09-02,Caramel Macchiato,23,5.23,120.29
+2025-09-02,Adeni Chai Latte,16,4.19,67.04
+2025-09-02,Iced Qamaria Latte,16,4.45,71.2
+2025-09-02,Iced Pistachio Latte,28,4.46,124.88
+2025-09-02,Iced Matcha Latte,13,6.11,79.43
+2025-09-02,Iced Americano,33,3.98,131.34
+2025-09-02,Iced Mocha Latte,11,4.19,46.09
+2025-09-02,Iced Caramel Macchiato,29,5.75,166.75
+2025-09-02,Adeni Tea,27,4.42,119.34
+2025-09-02,Mufawaar,8,3.72,29.76
+2025-09-02,Marib,14,3.5,49.0
+2025-09-02,Sana'a,8,3.98,31.84
+2025-09-02,Juban,15,3.88,58.2
+2025-09-03,Qamaria Latte,7,4.72,33.04
+2025-09-03,Matcha Latte,31,4.05,125.55
+2025-09-03,Cappuccino,25,5.64,141.0
+2025-09-03,Pistachio Latte,19,6.36,120.84
+2025-09-03,Mocha Latte,40,5.7,228.0
+2025-09-03,Latte,7,4.28,29.96
+2025-09-03,Cortado,6,6.42,38.52
+2025-09-03,Turkish Coffee,22,6.37,140.14
+2025-09-03,Americano,32,5.73,183.36
+2025-09-03,Espresso,8,3.56,28.48
+2025-09-03,Caramel Macchiato,24,5.78,138.72
+2025-09-03,Adeni Chai Latte,33,5.1,168.3
+2025-09-03,Iced Qamaria Latte,25,6.32,158.0
+2025-09-03,Iced Pistachio Latte,12,4.1,49.2
+2025-09-03,Iced Matcha Latte,39,5.07,197.73
+2025-09-03,Iced Americano,32,3.63,116.16
+2025-09-03,Iced Mocha Latte,27,6.16,166.32
+2025-09-03,Iced Caramel Macchiato,10,5.51,55.1
+2025-09-03,Adeni Tea,7,3.7,25.9
+2025-09-03,Mufawaar,40,3.62,144.8
+2025-09-03,Marib,26,5.86,152.36
+2025-09-03,Sana'a,30,3.67,110.1
+2025-09-03,Juban,19,3.65,69.35
+2025-09-04,Qamaria Latte,39,4.66,181.74
+2025-09-04,Matcha Latte,17,3.85,65.45
+2025-09-04,Cappuccino,16,4.01,64.16
+2025-09-04,Pistachio Latte,22,4.47,98.34
+2025-09-04,Mocha Latte,11,6.03,66.33
+2025-09-04,Latte,12,4.46,53.52
+2025-09-04,Cortado,36,6.32,227.52
+2025-09-04,Turkish Coffee,34,3.68,125.12
+2025-09-04,Americano,10,5.86,58.6
+2025-09-04,Espresso,28,5.19,145.32
+2025-09-04,Caramel Macchiato,36,4.15,149.4
+2025-09-04,Adeni Chai Latte,32,5.66,181.12
+2025-09-04,Iced Qamaria Latte,5,5.96,29.8
+2025-09-04,Iced Pistachio Latte,40,4.32,172.8
+2025-09-04,Iced Matcha Latte,31,4.42,137.02
+2025-09-04,Iced Americano,30,5.35,160.5
+2025-09-04,Iced Mocha Latte,15,4.02,60.3
+2025-09-04,Iced Caramel Macchiato,15,6.01,90.15
+2025-09-04,Adeni Tea,27,3.71,100.17
+2025-09-04,Mufawaar,32,6.04,193.28
+2025-09-04,Marib,5,6.06,30.3
+2025-09-04,Sana'a,6,6.34,38.04
+2025-09-04,Juban,35,4.22,147.7
+2025-09-05,Qamaria Latte,12,5.84,70.08
+2025-09-05,Matcha Latte,13,3.91,50.83
+2025-09-05,Cappuccino,22,4.96,109.12
+2025-09-05,Pistachio Latte,16,6.17,98.72
+2025-09-05,Mocha Latte,39,4.63,180.57
+2025-09-05,Latte,32,3.77,120.64
+2025-09-05,Cortado,27,6.11,164.97
+2025-09-05,Turkish Coffee,17,5.73,97.41
+2025-09-05,Americano,18,5.63,101.34
+2025-09-05,Espresso,7,4.5,31.5
+2025-09-05,Caramel Macchiato,36,5.2,187.2
+2025-09-05,Adeni Chai Latte,22,5.92,130.24
+2025-09-05,Iced Qamaria Latte,20,4.76,95.2
+2025-09-05,Iced Pistachio Latte,38,5.34,202.92
+2025-09-05,Iced Matcha Latte,38,5.8,220.4
+2025-09-05,Iced Americano,24,5.2,124.8
+2025-09-05,Iced Mocha Latte,27,3.85,103.95
+2025-09-05,Iced Caramel Macchiato,11,5.87,64.57
+2025-09-05,Adeni Tea,19,3.86,73.34
+2025-09-05,Mufawaar,13,5.65,73.45
+2025-09-05,Marib,39,4.61,179.79
+2025-09-05,Sana'a,32,5.4,172.8
+2025-09-05,Juban,11,4.6,50.6
+2025-09-06,Qamaria Latte,27,3.62,97.74
+2025-09-06,Matcha Latte,10,4.86,48.6
+2025-09-06,Cappuccino,12,4.89,58.68
+2025-09-06,Pistachio Latte,5,5.33,26.65
+2025-09-06,Mocha Latte,9,5.01,45.09
+2025-09-06,Latte,27,6.06,163.62
+2025-09-06,Cortado,10,4.43,44.3
+2025-09-06,Turkish Coffee,30,4.19,125.7
+2025-09-06,Americano,27,6.22,167.94
+2025-09-06,Espresso,24,4.16,99.84
+2025-09-06,Caramel Macchiato,37,5.31,196.47
+2025-09-06,Adeni Chai Latte,5,4.59,22.95
+2025-09-06,Iced Qamaria Latte,24,4.49,107.76
+2025-09-06,Iced Pistachio Latte,12,5.05,60.6
+2025-09-06,Iced Matcha Latte,23,5.82,133.86
+2025-09-06,Iced Americano,15,3.68,55.2
+2025-09-06,Iced Mocha Latte,38,3.58,136.04
+2025-09-06,Iced Caramel Macchiato,25,4.94,123.5
+2025-09-06,Adeni Tea,12,4.34,52.08
+2025-09-06,Mufawaar,22,4.32,95.04
+2025-09-06,Marib,12,3.61,43.32
+2025-09-06,Sana'a,29,5.0,145.0
+2025-09-06,Juban,38,6.27,238.26
+2025-09-07,Qamaria Latte,21,5.4,113.4
+2025-09-07,Matcha Latte,17,4.91,83.47
+2025-09-07,Cappuccino,11,5.48,60.28
+2025-09-07,Pistachio Latte,8,5.47,43.76
+2025-09-07,Mocha Latte,5,5.07,25.35
+2025-09-07,Latte,20,3.73,74.6
+2025-09-07,Cortado,22,4.07,89.54
+2025-09-07,Turkish Coffee,10,3.75,37.5
+2025-09-07,Americano,25,5.31,132.75
+2025-09-07,Espresso,11,3.76,41.36
+2025-09-07,Caramel Macchiato,28,3.72,104.16
+2025-09-07,Adeni Chai Latte,22,3.6,79.2
+2025-09-07,Iced Qamaria Latte,19,5.16,98.04
+2025-09-07,Iced Pistachio Latte,7,6.14,42.98
+2025-09-07,Iced Matcha Latte,17,4.2,71.4
+2025-09-07,Iced Americano,14,4.1,57.4
+2025-09-07,Iced Mocha Latte,35,5.79,202.65
+2025-09-07,Iced Caramel Macchiato,36,6.22,223.92
+2025-09-07,Adeni Tea,29,5.88,170.52
+2025-09-07,Mufawaar,19,4.68,88.92
+2025-09-07,Marib,34,6.06,206.04
+2025-09-07,Sana'a,18,6.45,116.1
+2025-09-07,Juban,24,4.45,106.8
+2025-09-08,Qamaria Latte,7,6.18,43.26
+2025-09-08,Matcha Latte,5,6.05,30.25
+2025-09-08,Cappuccino,18,4.3,77.4
+2025-09-08,Pistachio Latte,25,3.79,94.75
+2025-09-08,Mocha Latte,18,5.09,91.62
+2025-09-08,Latte,39,5.85,228.15
+2025-09-08,Cortado,15,4.34,65.1
+2025-09-08,Turkish Coffee,40,5.2,208.0
+2025-09-08,Americano,8,5.91,47.28
+2025-09-08,Espresso,18,4.74,85.32
+2025-09-08,Caramel Macchiato,7,5.08,35.56
+2025-09-08,Adeni Chai Latte,20,5.2,104.0
+2025-09-08,Iced Qamaria Latte,22,3.57,78.54
+2025-09-08,Iced Pistachio Latte,33,5.12,168.96
+2025-09-08,Iced Matcha Latte,30,5.9,177.0
+2025-09-08,Iced Americano,29,5.46,158.34
+2025-09-08,Iced Mocha Latte,36,5.32,191.52
+2025-09-08,Iced Caramel Macchiato,21,6.27,131.67
+2025-09-08,Adeni Tea,34,5.89,200.26
+2025-09-08,Mufawaar,23,3.75,86.25
+2025-09-08,Marib,15,5.61,84.15
+2025-09-08,Sana'a,37,5.49,203.13
+2025-09-08,Juban,37,6.33,234.21
+2025-09-09,Qamaria Latte,11,5.73,63.03
+2025-09-09,Matcha Latte,5,5.2,26.0
+2025-09-09,Cappuccino,19,6.24,118.56
+2025-09-09,Pistachio Latte,12,6.38,76.56
+2025-09-09,Mocha Latte,21,5.73,120.33
+2025-09-09,Latte,10,6.34,63.4
+2025-09-09,Cortado,9,5.0,45.0
+2025-09-09,Turkish Coffee,31,4.31,133.61
+2025-09-09,Americano,33,5.52,182.16
+2025-09-09,Espresso,27,3.82,103.14
+2025-09-09,Caramel Macchiato,18,6.44,115.92
+2025-09-09,Adeni Chai Latte,14,4.41,61.74
+2025-09-09,Iced Qamaria Latte,39,4.64,180.96
+2025-09-09,Iced Pistachio Latte,11,6.09,66.99
+2025-09-09,Iced Matcha Latte,36,4.43,159.48
+2025-09-09,Iced Americano,30,3.53,105.9
+2025-09-09,Iced Mocha Latte,18,5.97,107.46
+2025-09-09,Iced Caramel Macchiato,14,4.37,61.18
+2025-09-09,Adeni Tea,6,5.9,35.4
+2025-09-09,Mufawaar,5,5.57,27.85
+2025-09-09,Marib,19,5.76,109.44
+2025-09-09,Sana'a,34,4.91,166.94
+2025-09-09,Juban,19,3.62,68.78
+2025-09-10,Qamaria Latte,39,5.63,219.57
+2025-09-10,Matcha Latte,29,4.39,127.31
+2025-09-10,Cappuccino,18,4.98,89.64
+2025-09-10,Pistachio Latte,32,5.07,162.24
+2025-09-10,Mocha Latte,6,6.17,37.02
+2025-09-10,Latte,29,3.61,104.69
+2025-09-10,Cortado,37,6.05,223.85
+2025-09-10,Turkish Coffee,22,5.27,115.94
+2025-09-10,Americano,18,5.34,96.12
+2025-09-10,Espresso,16,4.32,69.12
+2025-09-10,Caramel Macchiato,37,4.43,163.91
+2025-09-10,Adeni Chai Latte,5,5.96,29.8
+2025-09-10,Iced Qamaria Latte,5,5.31,26.55
+2025-09-10,Iced Pistachio Latte,11,4.72,51.92
+2025-09-10,Iced Matcha Latte,21,5.1,107.1
+2025-09-10,Iced Americano,24,5.26,126.24
+2025-09-10,Iced Mocha Latte,36,4.89,176.04
+2025-09-10,Iced Caramel Macchiato,31,4.84,150.04
+2025-09-10,Adeni Tea,37,4.21,155.77
+2025-09-10,Mufawaar,25,5.77,144.25
+2025-09-10,Marib,39,4.87,189.93
+2025-09-10,Sana'a,6,4.34,26.04
+2025-09-10,Juban,37,3.52,130.24
+2025-09-11,Qamaria Latte,40,6.0,240.0
+2025-09-11,Matcha Latte,35,5.28,184.8
+2025-09-11,Cappuccino,18,4.81,86.58
+2025-09-11,Pistachio Latte,27,4.38,118.26
+2025-09-11,Mocha Latte,35,6.23,218.05
+2025-09-11,Latte,33,5.88,194.04
+2025-09-11,Cortado,25,4.64,116.0
+2025-09-11,Turkish Coffee,11,4.36,47.96
+2025-09-11,Americano,9,5.95,53.55
+2025-09-11,Espresso,20,5.37,107.4
+2025-09-11,Caramel Macchiato,24,6.23,149.52
+2025-09-11,Adeni Chai Latte,30,6.42,192.6
+2025-09-11,Iced Qamaria Latte,24,4.97,119.28
+2025-09-11,Iced Pistachio Latte,19,4.26,80.94
+2025-09-11,Iced Matcha Latte,39,6.3,245.7
+2025-09-11,Iced Americano,16,4.77,76.32
+2025-09-11,Iced Mocha Latte,32,3.7,118.4
+2025-09-11,Iced Caramel Macchiato,17,3.68,62.56
+2025-09-11,Adeni Tea,26,3.68,95.68
+2025-09-11,Mufawaar,27,4.77,128.79
+2025-09-11,Marib,14,6.05,84.7
+2025-09-11,Sana'a,39,4.25,165.75
+2025-09-11,Juban,26,5.4,140.4
+2025-09-12,Qamaria Latte,32,3.88,124.16
+2025-09-12,Matcha Latte,22,4.88,107.36
+2025-09-12,Cappuccino,24,4.25,102.0
+2025-09-12,Pistachio Latte,29,5.06,146.74
+2025-09-12,Mocha Latte,40,4.79,191.6
+2025-09-12,Latte,31,5.98,185.38
+2025-09-12,Cortado,39,5.84,227.76
+2025-09-12,Turkish Coffee,14,4.9,68.6
+2025-09-12,Americano,33,5.5,181.5
+2025-09-12,Espresso,6,6.42,38.52
+2025-09-12,Caramel Macchiato,32,6.21,198.72
+2025-09-12,Adeni Chai Latte,28,3.91,109.48
+2025-09-12,Iced Qamaria Latte,21,3.91,82.11
+2025-09-12,Iced Pistachio Latte,25,4.26,106.5
+2025-09-12,Iced Matcha Latte,6,3.84,23.04
+2025-09-12,Iced Americano,16,5.74,91.84
+2025-09-12,Iced Mocha Latte,29,5.95,172.55
+2025-09-12,Iced Caramel Macchiato,8,4.85,38.8
+2025-09-12,Adeni Tea,37,5.52,204.24
+2025-09-12,Mufawaar,33,6.23,205.59
+2025-09-12,Marib,16,5.38,86.08
+2025-09-12,Sana'a,31,4.46,138.26
+2025-09-12,Juban,11,4.92,54.12
+2025-09-13,Qamaria Latte,16,4.94,79.04
+2025-09-13,Matcha Latte,30,6.02,180.6
+2025-09-13,Cappuccino,29,5.63,163.27
+2025-09-13,Pistachio Latte,35,6.28,219.8
+2025-09-13,Mocha Latte,12,4.95,59.4
+2025-09-13,Latte,5,5.05,25.25
+2025-09-13,Cortado,37,3.85,142.45
+2025-09-13,Turkish Coffee,20,4.49,89.8
+2025-09-13,Americano,25,5.02,125.5
+2025-09-13,Espresso,27,4.88,131.76
+2025-09-13,Caramel Macchiato,35,4.83,169.05
+2025-09-13,Adeni Chai Latte,25,4.59,114.75
+2025-09-13,Iced Qamaria Latte,39,5.71,222.69
+2025-09-13,Iced Pistachio Latte,16,4.05,64.8
+2025-09-13,Iced Matcha Latte,38,4.81,182.78
+2025-09-13,Iced Americano,36,5.65,203.4
+2025-09-13,Iced Mocha Latte,36,4.5,162.0
+2025-09-13,Iced Caramel Macchiato,13,3.85,50.05
+2025-09-13,Adeni Tea,21,6.37,133.77
+2025-09-13,Mufawaar,22,5.86,128.92
+2025-09-13,Marib,23,4.41,101.43
+2025-09-13,Sana'a,18,6.35,114.3
+2025-09-13,Juban,16,4.72,75.52
+2025-09-14,Qamaria Latte,8,6.29,50.32
+2025-09-14,Matcha Latte,17,3.56,60.52
+2025-09-14,Cappuccino,18,4.2,75.6
+2025-09-14,Pistachio Latte,31,5.23,162.13
+2025-09-14,Mocha Latte,10,4.03,40.3
+2025-09-14,Latte,30,4.36,130.8
+2025-09-14,Cortado,16,4.7,75.2
+2025-09-14,Turkish Coffee,22,4.12,90.64
+2025-09-14,Americano,21,5.55,116.55
+2025-09-14,Espresso,18,5.37,96.66
+2025-09-14,Caramel Macchiato,29,6.35,184.15
+2025-09-14,Adeni Chai Latte,15,6.25,93.75
+2025-09-14,Iced Qamaria Latte,34,5.51,187.34
+2025-09-14,Iced Pistachio Latte,32,5.81,185.92
+2025-09-14,Iced Matcha Latte,8,4.47,35.76
+2025-09-14,Iced Americano,28,5.35,149.8
+2025-09-14,Iced Mocha Latte,30,4.91,147.3
+2025-09-14,Iced Caramel Macchiato,31,5.38,166.78
+2025-09-14,Adeni Tea,33,5.35,176.55
+2025-09-14,Mufawaar,35,5.21,182.35
+2025-09-14,Marib,10,4.76,47.6
+2025-09-14,Sana'a,39,4.37,170.43
+2025-09-14,Juban,23,3.83,88.09
+2025-09-15,Qamaria Latte,18,4.13,74.34
+2025-09-15,Matcha Latte,32,5.62,179.84
+2025-09-15,Cappuccino,15,6.48,97.2
+2025-09-15,Pistachio Latte,12,4.61,55.32
+2025-09-15,Mocha Latte,5,6.3,31.5
+2025-09-15,Latte,35,6.39,223.65
+2025-09-15,Cortado,18,5.63,101.34
+2025-09-15,Turkish Coffee,18,5.98,107.64
+2025-09-15,Americano,25,3.64,91.0
+2025-09-15,Espresso,5,6.1,30.5
+2025-09-15,Caramel Macchiato,17,4.45,75.65
+2025-09-15,Adeni Chai Latte,9,3.8,34.2
+2025-09-15,Iced Qamaria Latte,25,3.84,96.0
+2025-09-15,Iced Pistachio Latte,19,3.98,75.62
+2025-09-15,Iced Matcha Latte,36,4.75,171.0
+2025-09-15,Iced Americano,27,6.34,171.18
+2025-09-15,Iced Mocha Latte,12,5.5,66.0
+2025-09-15,Iced Caramel Macchiato,26,5.84,151.84
+2025-09-15,Adeni Tea,16,4.66,74.56
+2025-09-15,Mufawaar,23,6.2,142.6
+2025-09-15,Marib,8,5.19,41.52
+2025-09-15,Sana'a,21,3.9,81.9
+2025-09-15,Juban,30,5.71,171.3
+2025-09-16,Qamaria Latte,37,5.55,205.35
+2025-09-16,Matcha Latte,8,4.63,37.04
+2025-09-16,Cappuccino,19,4.22,80.18
+2025-09-16,Pistachio Latte,13,3.92,50.96
+2025-09-16,Mocha Latte,25,5.57,139.25
+2025-09-16,Latte,34,5.56,189.04
+2025-09-16,Cortado,38,3.89,147.82
+2025-09-16,Turkish Coffee,17,5.28,89.76
+2025-09-16,Americano,9,4.77,42.93
+2025-09-16,Espresso,34,6.32,214.88
+2025-09-16,Caramel Macchiato,30,4.6,138.0
+2025-09-16,Adeni Chai Latte,39,5.87,228.93
+2025-09-16,Iced Qamaria Latte,11,5.52,60.72
+2025-09-16,Iced Pistachio Latte,11,6.32,69.52
+2025-09-16,Iced Matcha Latte,34,5.72,194.48
+2025-09-16,Iced Americano,27,5.45,147.15
+2025-09-16,Iced Mocha Latte,33,5.24,172.92
+2025-09-16,Iced Caramel Macchiato,8,3.63,29.04
+2025-09-16,Adeni Tea,8,4.06,32.48
+2025-09-16,Mufawaar,32,4.0,128.0
+2025-09-16,Marib,31,3.85,119.35
+2025-09-16,Sana'a,28,3.95,110.6
+2025-09-16,Juban,11,5.43,59.73
+2025-09-17,Qamaria Latte,10,5.13,51.3
+2025-09-17,Matcha Latte,24,4.98,119.52
+2025-09-17,Cappuccino,24,5.28,126.72
+2025-09-17,Pistachio Latte,35,5.72,200.2
+2025-09-17,Mocha Latte,25,6.33,158.25
+2025-09-17,Latte,13,4.7,61.1
+2025-09-17,Cortado,10,5.02,50.2
+2025-09-17,Turkish Coffee,36,5.37,193.32
+2025-09-17,Americano,24,5.81,139.44
+2025-09-17,Espresso,19,4.78,90.82
+2025-09-17,Caramel Macchiato,8,6.16,49.28
+2025-09-17,Adeni Chai Latte,27,5.84,157.68
+2025-09-17,Iced Qamaria Latte,40,4.42,176.8
+2025-09-17,Iced Pistachio Latte,12,6.5,78.0
+2025-09-17,Iced Matcha Latte,12,3.79,45.48
+2025-09-17,Iced Americano,21,5.58,117.18
+2025-09-17,Iced Mocha Latte,22,4.25,93.5
+2025-09-17,Iced Caramel Macchiato,21,4.05,85.05
+2025-09-17,Adeni Tea,39,5.35,208.65
+2025-09-17,Mufawaar,25,5.13,128.25
+2025-09-17,Marib,19,4.3,81.7
+2025-09-17,Sana'a,8,3.73,29.84
+2025-09-17,Juban,20,6.48,129.6
+2025-09-18,Qamaria Latte,24,5.8,139.2
+2025-09-18,Matcha Latte,18,5.55,99.9
+2025-09-18,Cappuccino,29,3.58,103.82
+2025-09-18,Pistachio Latte,30,4.18,125.4
+2025-09-18,Mocha Latte,32,5.53,176.96
+2025-09-18,Latte,28,4.57,127.96
+2025-09-18,Cortado,34,4.56,155.04
+2025-09-18,Turkish Coffee,26,5.4,140.4
+2025-09-18,Americano,8,4.37,34.96
+2025-09-18,Espresso,25,6.09,152.25
+2025-09-18,Caramel Macchiato,10,3.96,39.6
+2025-09-18,Adeni Chai Latte,24,6.26,150.24
+2025-09-18,Iced Qamaria Latte,35,4.94,172.9
+2025-09-18,Iced Pistachio Latte,35,3.76,131.6
+2025-09-18,Iced Matcha Latte,6,6.36,38.16
+2025-09-18,Iced Americano,22,5.19,114.18
+2025-09-18,Iced Mocha Latte,39,4.35,169.65
+2025-09-18,Iced Caramel Macchiato,17,5.91,100.47
+2025-09-18,Adeni Tea,10,5.02,50.2
+2025-09-18,Mufawaar,29,5.35,155.15
+2025-09-18,Marib,10,4.8,48.0
+2025-09-18,Sana'a,32,3.5,112.0
+2025-09-18,Juban,39,4.68,182.52
+2025-09-19,Qamaria Latte,23,6.08,139.84
+2025-09-19,Matcha Latte,29,4.7,136.3
+2025-09-19,Cappuccino,18,6.19,111.42
+2025-09-19,Pistachio Latte,12,3.5,42.0
+2025-09-19,Mocha Latte,23,3.59,82.57
+2025-09-19,Latte,6,5.01,30.06
+2025-09-19,Cortado,6,5.66,33.96
+2025-09-19,Turkish Coffee,36,3.78,136.08
+2025-09-19,Americano,33,5.52,182.16
+2025-09-19,Espresso,39,5.97,232.83
+2025-09-19,Caramel Macchiato,23,4.19,96.37
+2025-09-19,Adeni Chai Latte,8,6.43,51.44
+2025-09-19,Iced Qamaria Latte,20,4.31,86.2
+2025-09-19,Iced Pistachio Latte,34,3.88,131.92
+2025-09-19,Iced Matcha Latte,30,6.21,186.3
+2025-09-19,Iced Americano,24,3.59,86.16
+2025-09-19,Iced Mocha Latte,26,6.32,164.32
+2025-09-19,Iced Caramel Macchiato,17,4.36,74.12
+2025-09-19,Adeni Tea,20,6.34,126.8
+2025-09-19,Mufawaar,28,4.21,117.88
+2025-09-19,Marib,26,5.52,143.52
+2025-09-19,Sana'a,26,5.6,145.6
+2025-09-19,Juban,34,4.85,164.9
+2025-09-20,Qamaria Latte,7,4.3,30.1
+2025-09-20,Matcha Latte,8,3.62,28.96
+2025-09-20,Cappuccino,36,4.43,159.48
+2025-09-20,Pistachio Latte,17,6.27,106.59
+2025-09-20,Mocha Latte,36,4.09,147.24
+2025-09-20,Latte,7,4.9,34.3
+2025-09-20,Cortado,17,3.92,66.64
+2025-09-20,Turkish Coffee,38,3.61,137.18
+2025-09-20,Americano,36,5.82,209.52
+2025-09-20,Espresso,36,6.13,220.68
+2025-09-20,Caramel Macchiato,25,3.98,99.5
+2025-09-20,Adeni Chai Latte,14,5.89,82.46
+2025-09-20,Iced Qamaria Latte,31,3.96,122.76
+2025-09-20,Iced Pistachio Latte,31,5.58,172.98
+2025-09-20,Iced Matcha Latte,32,4.44,142.08
+2025-09-20,Iced Americano,15,4.5,67.5
+2025-09-20,Iced Mocha Latte,33,6.35,209.55
+2025-09-20,Iced Caramel Macchiato,12,4.23,50.76
+2025-09-20,Adeni Tea,38,6.06,230.28
+2025-09-20,Mufawaar,11,5.27,57.97
+2025-09-20,Marib,12,4.05,48.6
+2025-09-20,Sana'a,18,6.45,116.1
+2025-09-20,Juban,21,4.52,94.92
+2025-09-21,Qamaria Latte,26,5.23,135.98
+2025-09-21,Matcha Latte,8,4.73,37.84
+2025-09-21,Cappuccino,34,4.18,142.12
+2025-09-21,Pistachio Latte,38,3.54,134.52
+2025-09-21,Mocha Latte,20,4.91,98.2
+2025-09-21,Latte,39,6.2,241.8
+2025-09-21,Cortado,7,4.27,29.89
+2025-09-21,Turkish Coffee,27,5.27,142.29
+2025-09-21,Americano,24,5.11,122.64
+2025-09-21,Espresso,34,5.27,179.18
+2025-09-21,Caramel Macchiato,13,3.95,51.35
+2025-09-21,Adeni Chai Latte,25,5.81,145.25
+2025-09-21,Iced Qamaria Latte,5,5.36,26.8
+2025-09-21,Iced Pistachio Latte,38,5.64,214.32
+2025-09-21,Iced Matcha Latte,35,5.84,204.4
+2025-09-21,Iced Americano,5,5.13,25.65
+2025-09-21,Iced Mocha Latte,37,5.26,194.62
+2025-09-21,Iced Caramel Macchiato,31,3.78,117.18
+2025-09-21,Adeni Tea,38,5.05,191.9
+2025-09-21,Mufawaar,27,5.54,149.58
+2025-09-21,Marib,27,3.92,105.84
+2025-09-21,Sana'a,18,4.69,84.42
+2025-09-21,Juban,22,3.52,77.44
+2025-09-22,Qamaria Latte,13,6.29,81.77
+2025-09-22,Matcha Latte,40,4.53,181.2
+2025-09-22,Cappuccino,12,3.97,47.64
+2025-09-22,Pistachio Latte,23,5.67,130.41
+2025-09-22,Mocha Latte,7,4.82,33.74
+2025-09-22,Latte,5,5.76,28.8
+2025-09-22,Cortado,12,4.47,53.64
+2025-09-22,Turkish Coffee,7,4.38,30.66
+2025-09-22,Americano,33,6.05,199.65
+2025-09-22,Espresso,18,3.63,65.34
+2025-09-22,Caramel Macchiato,33,3.88,128.04
+2025-09-22,Adeni Chai Latte,39,3.88,151.32
+2025-09-22,Iced Qamaria Latte,18,4.12,74.16
+2025-09-22,Iced Pistachio Latte,13,4.06,52.78
+2025-09-22,Iced Matcha Latte,24,5.08,121.92
+2025-09-22,Iced Americano,34,4.13,140.42
+2025-09-22,Iced Mocha Latte,39,3.76,146.64
+2025-09-22,Iced Caramel Macchiato,26,6.43,167.18
+2025-09-22,Adeni Tea,26,3.96,102.96
+2025-09-22,Mufawaar,8,5.13,41.04
+2025-09-22,Marib,16,6.35,101.6
+2025-09-22,Sana'a,17,4.26,72.42
+2025-09-22,Juban,9,3.98,35.82
+2025-09-23,Qamaria Latte,37,3.55,131.35
+2025-09-23,Matcha Latte,27,4.02,108.54
+2025-09-23,Cappuccino,34,4.55,154.7
+2025-09-23,Pistachio Latte,23,3.98,91.54
+2025-09-23,Mocha Latte,26,5.44,141.44
+2025-09-23,Latte,17,4.2,71.4
+2025-09-23,Cortado,19,4.23,80.37
+2025-09-23,Turkish Coffee,36,6.4,230.4
+2025-09-23,Americano,10,5.47,54.7
+2025-09-23,Espresso,30,5.67,170.1
+2025-09-23,Caramel Macchiato,23,4.47,102.81
+2025-09-23,Adeni Chai Latte,14,4.65,65.1
+2025-09-23,Iced Qamaria Latte,35,5.7,199.5
+2025-09-23,Iced Pistachio Latte,13,6.11,79.43
+2025-09-23,Iced Matcha Latte,20,3.82,76.4
+2025-09-23,Iced Americano,28,5.58,156.24
+2025-09-23,Iced Mocha Latte,5,5.25,26.25
+2025-09-23,Iced Caramel Macchiato,39,3.88,151.32
+2025-09-23,Adeni Tea,17,5.08,86.36
+2025-09-23,Mufawaar,16,4.85,77.6
+2025-09-23,Marib,39,6.13,239.07
+2025-09-23,Sana'a,32,3.5,112.0
+2025-09-23,Juban,28,4.64,129.92
+2025-09-24,Qamaria Latte,35,6.08,212.8
+2025-09-24,Matcha Latte,29,3.73,108.17
+2025-09-24,Cappuccino,18,4.71,84.78
+2025-09-24,Pistachio Latte,16,5.11,81.76
+2025-09-24,Mocha Latte,11,6.27,68.97
+2025-09-24,Latte,34,4.11,139.74
+2025-09-24,Cortado,31,5.66,175.46
+2025-09-24,Turkish Coffee,39,3.68,143.52
+2025-09-24,Americano,21,4.72,99.12
+2025-09-24,Espresso,17,3.81,64.77
+2025-09-24,Caramel Macchiato,17,5.01,85.17
+2025-09-24,Adeni Chai Latte,34,4.67,158.78
+2025-09-24,Iced Qamaria Latte,15,6.14,92.1
+2025-09-24,Iced Pistachio Latte,34,6.27,213.18
+2025-09-24,Iced Matcha Latte,21,6.17,129.57
+2025-09-24,Iced Americano,33,5.21,171.93
+2025-09-24,Iced Mocha Latte,28,5.14,143.92
+2025-09-24,Iced Caramel Macchiato,8,5.25,42.0
+2025-09-24,Adeni Tea,22,3.57,78.54
+2025-09-24,Mufawaar,27,5.89,159.03
+2025-09-24,Marib,36,3.59,129.24
+2025-09-24,Sana'a,27,4.13,111.51
+2025-09-24,Juban,20,5.65,113.0

@@ -1,0 +1,6 @@
+TransactionID,Timestamp,CustomerID,StoreID,StoreType,Product,Quantity,UnitPrice
+T001,2024-01-01 10:00:00,C123,S001,Grocery,Apple,5,1.50
+T002,2024-01-01 11:00:00,C124,S002,Electronics,Phone,1,299.99
+T003,2024-01-01 12:00:00,C125,S001,Grocery,Banana,3,0.75
+T004,2024-01-01 13:00:00,C126,S003,Clothing,Shirt,2,25.00
+T005,2024-01-01 14:00:00,C127,S002,Electronics,Laptop,1,899.99

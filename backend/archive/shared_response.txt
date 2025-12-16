@@ -1,0 +1,5 @@
+- Company 6000000116 is associated with Arris Horsham based on the provided data.
+- The data shows multiple entries for Arris Horsham with various products and agreements.
+- The key fields such as Distributor, Quote #, and Material # consistently link back to Arris Horsham.
+- The pricing agreement details and sales & distribution agreement rules also mention Arris Horsham.
+- This indicates that Arris Horsham is the partner company associated with the ID 6000000116 in the SAP presales data.

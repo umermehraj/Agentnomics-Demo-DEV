@@ -1,0 +1,36 @@
+{
+  "name": "agentnomics-demo",
+  "version": "1.0.0",
+  "description": "This is a Python application used to demo our Agentnomics.ai product. When you run npm start and streamlit run app.py from the terminal a basic dashboard interface for reports pops up. You are able to select your report from the left sidebar, view it, and query our AI Agent with any questions about your report. The Agent responds to your questions using natural language.",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "cd frontend && npm start",
+    "start-all": "concurrently \"cd backend && python3 server.py\" \"python3 actions.py\" \"cd frontend && npm start\""
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Agentnomics-ai/Agentnomics-Demo.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/Agentnomics-ai/Agentnomics-Demo/issues"
+  },
+  "homepage": "https://github.com/Agentnomics-ai/Agentnomics-Demo#readme",
+  "dependencies": {
+    "concurrently": "^9.2.1",
+    "echarts": "^5.6.0",
+    "echarts-for-react": "^3.0.2",
+    "install": "^0.13.0",
+    "npm": "^11.6.1",
+    "papaparse": "^5.5.2",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "react-markdown": "^10.1.0",
+    "react-router-dom": "^6.30.1",
+    "react-scripts": "^5.0.1"
+  }
+}

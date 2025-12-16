@@ -1,0 +1,61 @@
+Store_ID,City,Month,Sales_USD,Footfall,Conversion_Rate,CSAT,Returns_%,Promo_Used,Top_Selling_Product,Manager_Comment
+ST001,Seattle,2024-10,202517.15,10639,0.34,77,3.5,Back-to-School,Jackets,"Upselling worked well, excellent execution."
+ST001,Seattle,2024-10,238960.12,13412,0.26,89,4.5,None,Outerwear,Teamwork improved customer engagement.
+ST001,Seattle,2024-11,253039.82,12063,0.37,91,3.4,None,Outerwear,Weather reduced weekend traffic significantly.
+ST001,Seattle,2024-12,194044.88,14871,0.33,94,2.9,Clearance Sale,Accessories,Weather reduced weekend traffic significantly.
+ST001,Seattle,2025-01,150990.57,10669,0.3,87,2.8,Loyalty Boost,Denim,Traffic grew 12% from promotion; strong upsell.
+ST001,Seattle,2025-02,196478.24,10768,0.39,92,3.1,None,Bags,Teamwork improved customer engagement.
+ST001,Seattle,2025-03,272708.38,14409,0.28,73,2.6,None,Outerwear,Traffic grew 12% from promotion; strong upsell.
+ST001,Seattle,2025-04,271768.72,14177,0.26,79,5.0,None,Jackets,Customer complaints about fitting rooms.
+ST001,Seattle,2025-05,176103.27,9453,0.35,84,3.5,None,T-Shirts,Holiday sale exceeded forecast by 15%.
+ST001,Seattle,2025-06,272375.82,12900,0.39,74,5.5,Loyalty Boost,T-Shirts,"Upselling worked well, excellent execution."
+ST001,Seattle,2025-07,272359.04,10018,0.26,74,3.7,Holiday Sale,Accessories,Inventory shortage caused missed sales.
+ST001,Seattle,2025-08,264455.99,11614,0.37,95,3.4,Clearance Sale,Sneakers,Holiday sale exceeded forecast by 15%.
+ST002,Portland,2024-10,174173.75,9593,0.33,70,4.8,Back-to-School,Jackets,Customer complaints about fitting rooms.
+ST002,Portland,2024-10,193778.02,12271,0.31,81,4.6,Holiday Sale,Sneakers,Effective loyalty campaign boosted footfall.
+ST002,Portland,2024-11,250206.81,10885,0.3,90,3.4,Clearance Sale,Sneakers,Holiday sale exceeded forecast by 15%.
+ST002,Portland,2024-12,178418.51,14828,0.35,77,4.0,None,T-Shirts,Effective loyalty campaign boosted footfall.
+ST002,Portland,2025-01,204744.19,11098,0.26,79,6.1,Clearance Sale,T-Shirts,Teamwork improved customer engagement.
+ST002,Portland,2025-02,270878.0,11103,0.31,79,4.1,Loyalty Boost,Denim,Weather reduced weekend traffic significantly.
+ST002,Portland,2025-03,262151.88,14068,0.35,84,3.3,Clearance Sale,Denim,Promotion poorly timed; minimal impact.
+ST002,Portland,2025-04,240263.87,10583,0.38,91,3.2,Clearance Sale,Outerwear,Teamwork improved customer engagement.
+ST002,Portland,2025-05,203071.96,11830,0.35,70,2.9,Loyalty Boost,Denim,Promotion poorly timed; minimal impact.
+ST002,Portland,2025-06,273487.33,10371,0.33,95,4.3,Holiday Sale,Jackets,Effective loyalty campaign boosted footfall.
+ST002,Portland,2025-07,210843.18,13350,0.34,94,5.0,Loyalty Boost,T-Shirts,Low staff coverage led to longer checkout lines.
+ST002,Portland,2025-08,279940.03,11519,0.26,71,6.3,None,Jackets,"Upselling worked well, excellent execution."
+ST003,San Francisco,2024-10,231431.96,14823,0.34,79,3.3,Back-to-School,T-Shirts,Effective loyalty campaign boosted footfall.
+ST003,San Francisco,2024-10,252602.29,11169,0.32,74,6.0,None,T-Shirts,Effective loyalty campaign boosted footfall.
+ST003,San Francisco,2024-11,204361.2,14857,0.28,78,3.3,None,Bags,Effective loyalty campaign boosted footfall.
+ST003,San Francisco,2024-12,173876.4,12925,0.34,90,6.1,None,Outerwear,Low staff coverage led to longer checkout lines.
+ST003,San Francisco,2025-01,219116.26,12767,0.33,73,3.8,None,Sneakers,Low staff coverage led to longer checkout lines.
+ST003,San Francisco,2025-02,224050.33,13366,0.29,70,4.8,None,Jackets,Weather reduced weekend traffic significantly.
+ST003,San Francisco,2025-03,269599.25,12254,0.26,80,4.5,Loyalty Boost,T-Shirts,Customer complaints about fitting rooms.
+ST003,San Francisco,2025-04,157475.86,12421,0.28,76,3.0,Holiday Sale,Jackets,Promotion poorly timed; minimal impact.
+ST003,San Francisco,2025-05,159183.9,10623,0.37,75,5.3,Loyalty Boost,Sneakers,Traffic grew 12% from promotion; strong upsell.
+ST003,San Francisco,2025-06,244217.23,10121,0.27,72,2.6,Loyalty Boost,Outerwear,Holiday sale exceeded forecast by 15%.
+ST003,San Francisco,2025-07,263213.38,14873,0.28,89,5.5,Loyalty Boost,Denim,Low staff coverage led to longer checkout lines.
+ST003,San Francisco,2025-08,266100.99,14120,0.32,79,3.2,Back-to-School,Denim,"Upselling worked well, excellent execution."
+ST004,Chicago,2024-10,244989.95,9102,0.28,91,5.7,Holiday Sale,Bags,"Upselling worked well, excellent execution."
+ST004,Chicago,2024-10,263645.51,9656,0.38,75,6.0,Holiday Sale,T-Shirts,Holiday sale exceeded forecast by 15%.
+ST004,Chicago,2024-11,190741.53,9373,0.34,70,3.7,Holiday Sale,Denim,Holiday sale exceeded forecast by 15%.
+ST004,Chicago,2024-12,255258.8,11422,0.29,85,4.2,Back-to-School,Sneakers,"Upselling worked well, excellent execution."
+ST004,Chicago,2025-01,238862.0,11740,0.35,95,5.8,Back-to-School,Accessories,"Upselling worked well, excellent execution."
+ST004,Chicago,2025-02,179462.57,10234,0.35,70,5.6,Clearance Sale,Outerwear,"Upselling worked well, excellent execution."
+ST004,Chicago,2025-03,243029.65,10866,0.28,83,6.5,Holiday Sale,Denim,Teamwork improved customer engagement.
+ST004,Chicago,2025-04,259662.01,9769,0.32,88,6.3,Holiday Sale,Denim,Teamwork improved customer engagement.
+ST004,Chicago,2025-05,231803.86,9501,0.4,78,3.2,None,Denim,Low staff coverage led to longer checkout lines.
+ST004,Chicago,2025-06,215387.15,12655,0.26,88,3.4,None,Denim,"Upselling worked well, excellent execution."
+ST004,Chicago,2025-07,161829.22,13112,0.27,93,4.8,Holiday Sale,Outerwear,Effective loyalty campaign boosted footfall.
+ST004,Chicago,2025-08,229480.11,10421,0.27,93,6.1,Holiday Sale,T-Shirts,Teamwork improved customer engagement.
+ST005,Los Angeles,2024-10,234691.49,14507,0.37,87,2.8,Holiday Sale,Bags,Customer complaints about fitting rooms.
+ST005,Los Angeles,2024-10,201405.93,13599,0.26,78,3.8,Loyalty Boost,Jackets,Traffic grew 12% from promotion; strong upsell.
+ST005,Los Angeles,2024-11,253150.04,9242,0.39,83,2.7,Holiday Sale,Sneakers,Teamwork improved customer engagement.
+ST005,Los Angeles,2024-12,184869.45,14503,0.29,88,4.6,Holiday Sale,Outerwear,Teamwork improved customer engagement.
+ST005,Los Angeles,2025-01,194793.97,10165,0.35,86,3.5,None,Sneakers,Traffic grew 12% from promotion; strong upsell.
+ST005,Los Angeles,2025-02,196143.41,10156,0.34,82,2.6,Clearance Sale,Accessories,Inventory shortage caused missed sales.
+ST005,Los Angeles,2025-03,251373.65,9176,0.25,76,3.4,Loyalty Boost,Jackets,Traffic grew 12% from promotion; strong upsell.
+ST005,Los Angeles,2025-04,233851.34,12555,0.27,83,2.8,Clearance Sale,Accessories,Effective loyalty campaign boosted footfall.
+ST005,Los Angeles,2025-05,249797.66,14280,0.29,92,3.9,Back-to-School,Jackets,Traffic grew 12% from promotion; strong upsell.
+ST005,Los Angeles,2025-06,270941.77,10799,0.29,89,2.9,Clearance Sale,Bags,Teamwork improved customer engagement.
+ST005,Los Angeles,2025-07,207494.44,12643,0.33,89,5.5,Back-to-School,T-Shirts,Traffic grew 12% from promotion; strong upsell.
+ST005,Los Angeles,2025-08,186698.8,14766,0.32,95,6.2,Clearance Sale,Bags,"Upselling worked well, excellent execution."

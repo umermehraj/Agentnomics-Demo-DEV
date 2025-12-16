@@ -1,0 +1,11 @@
+Task,Description
+Customers who buy X also tend to buy Y,"Drive product bundling and cross-sell offers (e.g., 'Buy Wireless Charger, get 20% off Power Bank')"
+Average basket size by store type,Compare average number of items per transaction in T-Mobile vs convenience stores to identify upsell opportunities
+Top-selling products by store type and time of day,"Tailor promotions and stock levels (e.g., Coffee sells more 6–9am, Chargers after 5pm)"
+Low-performing SKUs by store and month,Identify products to phase out or discount to reduce dead inventory
+Peak transaction hours by location,Optimize staffing and shift schedules at each store
+Price sensitivity by product category,Analyze how unit price affects sales volume to refine pricing strategy
+Repeat purchase behavior by customer,Identify loyal customers for targeted loyalty campaigns
+Product preferences by customer segment,"Segment customers by what they buy (e.g., tech-savvy vs essentials-only) and personalize marketing"
+Gross margin by product and store type,Focus sales efforts and promotions on high-margin products
+Sales uplift from product bundles,"Evaluate effectiveness of bundling promotions (e.g., phone + case + screen protector)"

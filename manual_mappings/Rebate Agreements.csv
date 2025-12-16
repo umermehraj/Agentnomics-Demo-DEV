@@ -1,0 +1,7 @@
+Category,Task,Description
+Rebate Agreements,Identify expired or inactive rebate agreements,"List all rebate agreements that are expired, inactive, or missing valid-to dates."
+Rebate Agreements,Check for duplicate or conflicting agreement numbers,Identify duplicate rebate agreement numbers or agreements with conflicting quote references.
+Rebate Agreements,Find agreements missing key fields like Quote or Customer,"Find rebate agreements missing Customer, Quote, or Material fields."
+Rebate Agreements,Analyze rebate rates exceeding allowed policy thresholds,Flag agreements where Material Rebate Rate exceeds policy threshold of 10%.
+Rebate Agreements,Check alignment between agreement validity and transaction dates,Check that all rebate accruals occurred within the agreement's validity period.
+Rebate Agreements,Detect agreements marked active but not linked to shipped transactions,List active agreements with no associated rebate transactions or shipped quantity.

@@ -1,0 +1,190 @@
+[
+  {
+    "label": "Compliance Manager",
+    "icon": "ClipboardList",
+    "description": "With the Compliance Manager AI Agent, easily manage Compliance Regulations, track product integrity, flag potential non-compliance events and prepare regulatory reports automatically.\n                  Benefits: \n                    - Improved Traceability\n                    - Improved Data Integrity  \n                    - Reduced Supplier Risk",
+    "items": [
+      {
+        "id": 1,
+        "title": "Cisco Compliance",
+        "path": "stores/CISCO-COMPLIANCE",
+        "file": "reports/Cisco_Compliance_Manager.csv",
+        "description": "The McKesson Sales Incentive Report outlines commission structures for selling medical products across categories like Electrodes, IV Therapy, Surgical Gloves, and Wound Closure. Sales reps earn tiered commissions under two plans. This report helps reps optimize their earnings based on product pricing and sales volume.",
+        "icon": "Network"
+      }
+    ]
+  },
+  {
+    "label": "Inventory Manager",
+    "icon": "ClipboardCheck",
+    "description": "With Inventory Manager Agent, you can easily monitor stock levels, predict stockouts, recommend replenishment or stock transfers and manage safety stock levels.\n                    Benefits: \n                      - Early Stockout Warning\n                      - Reduced Backorders \n                      - Reduced Supplier Risk",
+    "items": [
+      {
+        "id": 2,
+        "title": "Cisco Inventory",
+        "path": "stores/CISCO-INVENTORY",
+        "file": "/reports/Cisco_Inventory_Manager.csv",
+        "description": "Inventor report provides a comprehensive overview of the inventory management system, including stock levels, order history, and supplier information.",
+        "icon": "Network"
+      },
+      {
+        "id": 3,
+        "title": "Foxconn Inventory",
+        "path": "stores/FOXCON-INVENTORY",
+        "file": "/reports/Foxconn_Inventory_Manager.csv",
+        "description": "Hugo is a next-generation robotic-assisted surgical system designed for minimally invasive procedures, enhancing precision and efficiency in the operating room.",
+        "icon": "Factory"
+      },
+      {
+        "id": 4,
+        "title": "Solectron Inventory",
+        "path": "stores/SOLECTRON-INVENTORY",
+        "file": "/reports/Solectron_Inventory_Manager.csv",
+        "description": "Stealthstation is an advanced surgical navigation system that provides real-time imaging and guidance for complex neurosurgical and orthopedic procedures.",
+        "icon": "CircuitBoard"
+      }
+    ]
+  },
+  {
+    "label": "Procurement Manager",
+    "icon": "Folders",
+    "description": "With Procurement Manager Agent, you can easily generate Procurement Summary Reports, provide Vendor Selection Recommendations, monitor supplier performance and effectively negotiate contract renewals alerts.\n                    Benefits: \n                      - Reduce procurement cycle times \n                      - Reduce component/material cost \n                      - Improve vendor compliance",
+    "items": [
+      {
+        "id": 5,
+        "title": "Cisco Procurement",
+        "path": "stores/CISCO-PROCUREMENT",
+        "file": "/reports/Cisco_Procurement_Manager.csv",
+        "description": "Infinity OCT report includes information on optical coherence tomography performance and applications.",
+        "icon": "Network"
+      },
+      {
+        "id": 7,
+        "title": "Solectron Procurement",
+        "path": "stores/SOLECTRON-PROCUREMENT",
+        "file": "/reports/Solectron_Procurement_Manager.csv",
+        "description": "LigaSure Sealing report details the effectiveness and applications of LigaSure technology.",
+        "icon": "Factory"
+      },
+      {
+        "id": 38994,
+        "title": "Foxconn Procurement",
+        "path": "stores/FOXCONN-PROCUREMENT",
+        "file": "/reports/Foxconn_Procurement_Manager.csv",
+        "description": "This is a placeholder description",
+        "icon": "CircuitBoard"
+      },
+      {
+        "id": 48209,
+        "title": "Cisco supply chain",
+        "path": "stores/CISCO-SUPPLY-CHAIN",
+        "file": "/reports/Cisco_supply_chain.csv",
+        "description": "Cisco supply chain data",
+        "icon": "ChartSpline"
+      }
+    ]
+  },
+  {
+    "label": "Warehouse Manager",
+    "icon": "Warehouse",
+    "description": "Warehouse Manager Agent enables you to plan warehouse activities such as receiving, put-away, picking efficiently. You can predict labor needs, flag inventory anomalies and recommend warehouse layout optimizations, with simple commands.\n                    Benefits:\n                      - More Efficient operations \n                      - Reduced inventory errors \n                      - Improved SLA's",
+    "items": [
+      {
+        "id": 9,
+        "title": "Cisco Warehouse",
+        "path": "stores/CISCO-WAREHOUSE",
+        "file": "/reports/Cisco_Warehouse_Manager.csv",
+        "description": "The McKesson Sales Incentive Report outlines commission structures for selling medical products across categories like Electrodes, IV Therapy, Surgical Gloves, and Wound Closure. Sales reps earn tiered commissions under two plans. This report helps reps optimize their earnings based on product pricing and sales volume.",
+        "icon": "Network"
+      },
+      {
+        "id": 10,
+        "title": "Foxconn Warehouse",
+        "path": "stores/FOXCON-WAREHOUSE",
+        "file": "/reports/Foxconn_Warehouse_Manager.csv",
+        "description": "The McKesson Sales Incentive Report outlines commission structures for selling medical products across categories like Electrodes, IV Therapy, Surgical Gloves, and Wound Closure. Sales reps earn tiered commissions under two plans. This report helps reps optimize their earnings based on product pricing and sales volume.",
+        "icon": "Factory"
+      },
+      {
+        "id": 11,
+        "title": "Solectron Warehouse",
+        "path": "stores/SOLECTRON-WAREHOUSE",
+        "file": "/reports/Solectron_Warehouse_Manager.csv",
+        "description": "The McKesson Sales Incentive Report outlines commission structures for selling medical products across categories like Electrodes, IV Therapy, Surgical Gloves, and Wound Closure. Sales reps earn tiered commissions under two plans. This report helps reps optimize their earnings based on product pricing and sales volume.",
+        "icon": "CircuitBoard"
+      }
+    ]
+  },
+  {
+    "label": "Pricing Manager",
+    "icon": "Receipt",
+    "description": "AI Agents for Pre-Sales and Order Management provide insights into pricing efficiency, partner performance, agreement utilization, and revenue leakage to accelerate decision making. Using these AI Agents, you can ensure\n- Proactive Quote Expiry Alerts\n- Margin Protection on Commissioned SKUs\n- Dynamic Quota Usage Monitoring\n- Automated Rebate & Agreement Renewal\n- Sales Rep & Partner Performance Insights",
+    "children": [
+      {
+        "label": "Rebates",
+        "items": [
+          {
+            "id": 18,
+            "title": "Rebate Agreements",
+            "path": "stores/REBATE",
+            "file": "/reports/rebate_agreement.csv",
+            "description": "The Sales Agent report provides insights into sales performance and customer management.",
+            "icon": "FileSignature"
+          },
+          {
+            "id": 19,
+            "title": "Rebate Details",
+            "path": "stores/REBATE-DETAILS",
+            "file": "/reports/rebate_details.csv",
+            "description": "The Sales Agent report provides insights into sales performance and customer management.",
+            "icon": "FileText"
+          },
+          {
+            "id": 20,
+            "title": "Rebate Margins",
+            "path": "stores/REBATE-MARGINS",
+            "file": "/reports/rebate_margins.csv",
+            "description": "The Sales Agent report provides insights into sales performance and customer management.",
+            "icon": "BarChart3"
+          }
+        ]
+      },
+      {
+        "label": "Pricing",
+        "items": [
+          {
+            "id": 21,
+            "title": "Pricing Agreement",
+            "path": "stores/PRICING",
+            "file": "/reports/pricing_agreement.csv",
+            "description": "The Sales Agent report provides insights into sales performance and customer management.",
+            "icon": "FileSpreadsheet"
+          },
+          {
+            "id": 22,
+            "title": "Quotes Part",
+            "path": "stores/QUOTES-PART",
+            "file": "/reports/quotes_part.csv",
+            "description": "The Sales Agent report provides insights into sales performance and customer management.",
+            "icon": "FileDollarSign"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "label": "Store Manager",
+    "icon": "Store",
+    "description": "Store Agent provides insights into sales performance, customer management, and market trends. It helps optimize sales strategies and improve customer relationships.\n                    Benefits:\n                      - Enhanced Sales Performance\n                      - Improved Customer Management\n                      - Optimized Sales Strategies",
+    "items": [
+      {
+        "id": 23,
+        "title": "Sales",
+        "path": "stores/SALES",
+        "file": "/reports/sales.csv",
+        "description": "The Sales Agent report provides insights into sales performance and customer management.",
+        "icon": "ChartSpline"
+      }
+    ]
+  }
+]

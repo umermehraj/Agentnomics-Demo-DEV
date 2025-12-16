@@ -1,0 +1,15 @@
+Task,Description
+Review Inbound Schedule,"Get the list of incoming shipments (POs, transfers) scheduled for today"
+Plan Put-Away Activities,Recommend optimal locations for storing inbound goods
+Assess Picking and Packing Workload,Analyze today’s outbound orders and required pick tasks
+Detect Inventory Discrepancies,Compare expected vs. actual bin quantities
+Identify Slow-Moving or Aging Inventory,Find SKUs not moved in X days
+Optimize Storage Layout,Recommend re-slotting of high-velocity items closer to pack stations
+Generate Task Assignments,"Output task queue for receiving, picking, put-away, cycle counting"
+Track Warehouse KPIs,"Monitor metrics like order fulfillment rate, dock-to-stock time, picking accuracy"
+Exception Handling,"Detect and react to blocked aisles, damaged racks, or delayed trucks"
+End-of-Day Summary,"Generate report with SKUs received, orders picked, exceptions resolved"
+Re-slotting SKUs,Identify 10 SKUs that need re-slotting due to rising pick frequency.
+Put-away Task List,Generate today's put-away task list for Receiving Dock 2.
+Idle SKUs,Which SKUs have been idle in high-traffic zones for over 30 days?
+SLA Risk,Highlight all orders at risk of missing SLA due to picker backlog

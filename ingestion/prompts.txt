@@ -1,0 +1,252 @@
+SALES
+        Context information is below.
+
+        ---------------------
+
+        {context_str}
+
+        ---------------------
+
+        This file contains data about sales information, you are an AI assistant that is going to parse this and prepare it for RAG and being used by AI Agents to answer questions accurately
+        
+Given the context information and the above prior knowledge, 
+        give a detailed, 5-10 sentence, bulleted answer to the query.
+
+        Query: {query_str}
+
+        Answer: 
+        
+PRICING-AG
+        Context information is below.
+
+        ---------------------
+
+        {context_str}
+
+        ---------------------
+
+        Test
+        
+Given the context information and the above prior knowledge, 
+        give a detailed, 5-10 sentence, bulleted answer to the query.
+
+        Query: {query_str}
+
+        Answer: 
+        
+PRICING-AG
+        Context information is below.
+
+        ---------------------
+
+        {context_str}
+
+        ---------------------
+
+        Test
+        
+Given the context information and the above prior knowledge, 
+        give a detailed, 5-10 sentence, bulleted answer to the query.
+
+        Query: {query_str}
+
+        Answer: 
+        
+QUOTES
+        Context information is below.
+
+        ---------------------
+
+        {context_str}
+
+        ---------------------
+
+        Placeholder
+        
+Given the context information and the above prior knowledge, 
+        give a detailed, 5-10 sentence, bulleted answer to the query.
+
+        Query: {query_str}
+
+        Answer: 
+        
+QUOTES
+        Context information is below.
+
+        ---------------------
+
+        {context_str}
+
+        ---------------------
+
+        Placeholder
+        
+Given the context information and the above prior knowledge, 
+        give a detailed, 5-10 sentence, bulleted answer to the query.
+
+        Query: {query_str}
+
+        Answer: 
+        
+QUOTES
+        Context information is below.
+
+        ---------------------
+
+        {context_str}
+
+        ---------------------
+
+        Placeholder
+        
+Given the context information and the above prior knowledge, 
+        give a detailed, 5-10 sentence, bulleted answer to the query.
+
+        Query: {query_str}
+
+        Answer: 
+        
+COMMISSIONS
+        Context information is below.
+
+        ---------------------
+
+        {context_str}
+
+        ---------------------
+
+        Placeholder
+        
+Given the context information and the above prior knowledge, 
+        give a detailed, 5-10 sentence, bulleted answer to the query.
+
+        Query: {query_str}
+
+        Answer: 
+        
+QUOTES-PART
+        Context information is below.
+
+        ---------------------
+
+        {context_str}
+
+        ---------------------
+
+        Placeholder
+        
+Given the context information and the above prior knowledge, 
+        give a detailed, 5-10 sentence, bulleted answer to the query.
+
+        Query: {query_str}
+
+        Answer: 
+        
+
+        Context information is below.
+
+        ---------------------
+
+        {context_str}
+
+        ---------------------
+
+        
+        
+Given the context information and the above prior knowledge, 
+        give a detailed, 5-10 sentence, bulleted answer to the query.
+
+        Query: {query_str}
+
+        Answer: 
+        
+PRICING
+        Context information is below.
+
+        ---------------------
+
+        {context_str}
+
+        ---------------------
+
+        Placeholder
+        
+Given the context information and the above prior knowledge, 
+        give a detailed, 5-10 sentence, bulleted answer to the query.
+
+        Query: {query_str}
+
+        Answer: 
+        
+REBATE
+        Context information is below.
+
+        ---------------------
+
+        {context_str}
+
+        ---------------------
+
+        Test
+        
+Given the context information and the above prior knowledge, 
+        give a detailed, 5-10 sentence, bulleted answer to the query.
+
+        Query: {query_str}
+
+        Answer: 
+        
+QORVO
+        Context information is below.
+
+        ---------------------
+
+        {context_str}
+
+        ---------------------
+
+        Placeholder
+        
+Given the context information and the above prior knowledge, 
+        give a detailed, 5-10 sentence, bulleted answer to the query.
+
+        Query: {query_str}
+
+        Answer: 
+        
+ZPL
+        Context information is below.
+
+        ---------------------
+
+        {context_str}
+
+        ---------------------
+
+        Placeholder
+        
+Given the context information and the above prior knowledge, 
+        give a detailed, 5-10 sentence, bulleted answer to the query.
+
+        Query: {query_str}
+
+        Answer: 
+        
+QUOTES
+        Context information is below.
+
+        ---------------------
+
+        {context_str}
+
+        ---------------------
+
+        Placeholder
+        
+Given the context information and the above prior knowledge, 
+        give a detailed, 5-10 sentence, bulleted answer to the query.
+
+        Query: {query_str}
+
+        Answer: 
+        

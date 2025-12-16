@@ -1,0 +1,7 @@
+Task,Description
+Volume-Based Pricing,"Highlight how price changes for QM78212 based on volume tiers (e.g., 1K, 10K, 100K units) with margin impact at each tier. Adjust pricing based on deal volume to ensure competitiveness and margin retention."
+Historical Deal Insights,"Show similar past deals for Vivo Mobile for the same or related SKUs including price, customer, and margin achieved. Reference historical quotes to align pricing with precedent and avoid excessive deviation, show a chart of Price vs. Margin History for the past 8 quarters"
+Margin & Profitability Guidance,"Calculate expected margin based on target price and flag if below Floor of 10% or minimum threshold. Ensure proposed price maintains acceptable margins; revise if below threshold. List customer or distributor, product and volume"
+NPI Pricing Support,Suggest analog pricing for new SKUs based on product family and cost-plus models; account for launch incentives. Use recommended analogs or guided ranges to price NPIs responsibly and competitively.
+Quote Risk,"Flag proposed prices that fall below historical low, outside margin limits, or require special approval. Verify if the quote triggers red flags and adjust or prepare justification as needed."
+Quote Approvals,"Indicate if the quote requires deal desk, finance, or VP approval based on pricing, margin, or volume rules. Prepare for approval if thresholds are exceeded or supporting documentation is needed."

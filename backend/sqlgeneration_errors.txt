@@ -1,0 +1,509 @@
+SQL GENERATION ERRORS LOG
+================================================================================
+Tracking SQL generation bugs and errors during testing
+
+TEST: Qamaria Restaurant Dataset (5 CSV files)
+DATE: 2025-11-25
+STATUS: Partial failures due to data quality issues
+
+================================================================================
+ERROR 1: Special Characters in Column Names
+================================================================================
+TABLE: data_sales___shifts
+COLUMN: total_sales_($)
+ISSUE: Column name contains special character ($) that causes SQL syntax error
+
+LLM Generated:
+  SELECT menu_item, SUM(total_sales_($)) AS total_sales
+  FROM data_sales___shifts
+
+PostgreSQL Error:
+  syntax error at or near "$"
+  HINT: Column names with $ need to be quoted
+
+Fix:
+  SELECT menu_item, SUM("total_sales_($)") AS total_sales
+  FROM data_sales___shifts
+
+ROOT CAUSE: LLM doesn't quote column names with special characters
+IMPACT: 3/4 tiles failed for this table
+DATA FILES: Qamaria_Sales_Data_With_Shift copy.csv
+
+================================================================================
+ERROR 2: VARCHAR Column Used as Numeric
+================================================================================
+TABLE: data_menu___recipes
+COLUMN: qty1 (VARCHAR) - Contains numeric values with units
+ISSUE: SUM() function cannot work on VARCHAR, needs explicit type cast
+
+LLM Generated:
+  SELECT ingredient1 AS ingredient, SUM(qty1) AS total_qty
+  FROM data_menu___recipes
+  GROUP BY ingredient1
+
+PostgreSQL Error:
+  function sum(character varying) does not exist
+  HINT: No function matches the given name and argument types
+
+Actual Data:
+  qty1 values: "8 oz", "2 cups", "1 tsp"
+
+Fix:
+  SELECT ingredient1, SUM(CAST(SUBSTRING(qty1, 1, POSITION(' ' IN qty1)-1) AS FLOAT))
+  FROM data_menu___recipes
+  GROUP BY ingredient1
+
+ROOT CAUSE: Data is stored as VARCHAR with units, not as numeric
+IMPACT: Blocked multiple tile generations
+DATA FILES: Qamariah_Menu_Recipes.csv
+
+================================================================================
+ERROR 3: Mixed Data Formats in Numeric Field
+================================================================================
+TABLE: data_menu___recipes
+COLUMN: qty2 (VARCHAR) - Same qty columns as qty1
+ISSUE: CAST to FLOAT fails on mixed data formats like "8 oz", "2 cups"
+
+LLM Generated:
+  SELECT AVG(CAST(qty2 AS FLOAT)) AS average_qty_steamed_milk
+  FROM data_menu___recipes
+  WHERE ingredient2 = 'Steamed Milk'
+
+PostgreSQL Error:
+  invalid input syntax for type double precision: "8 oz"
+
+ROOT CAUSE: LLM assumes numeric columns contain only numbers, doesn't handle unit strings
+IMPACT: 1/4 tiles failed for this table
+DATA FILES: Qamariah_Menu_Recipes.csv
+
+================================================================================
+SUMMARY
+================================================================================
+Total Errors Found: 3
+Affected Tables: 2 (data_sales___shifts, data_menu___recipes)
+Successful Tiles: 1/4 (25% success rate on real data)
+
+Patterns:
+1. LLM doesn't quote column names with special characters
+2. LLM doesn't detect VARCHAR columns that need type casting
+3. LLM doesn't handle mixed data formats (numeric + units)
+
+Affected Data Files:
+- Qamaria_Sales_Data_With_Shift copy.csv (column naming issue)
+- Qamariah_Menu_Recipes.csv (data format issue)
+- Qamariah_4Week_Sales_Data copy.csv (column naming issue)
+- Employee_Schedule_By_Shift.csv (no issues detected)
+- Ingredient_Inventory.csv (no issues detected)
+
+================================================================================
+RECOMMENDATIONS
+================================================================================
+
+1. PRE-INGESTION DATA VALIDATION
+   - Detect special characters in column names, quote them
+   - Identify VARCHAR columns with numeric content
+   - Validate numeric columns only contain numbers (no units)
+
+2. IMPROVE LLM PROMPTS
+   - Instruct LLM to quote all column names in SQL
+   - Provide column type information more explicitly
+   - Show examples of correct type casting
+
+3. SQL VALIDATION
+   - Parse generated SQL for syntax errors
+   - Validate column types before execution
+   - Provide helpful error messages with fixes
+
+4. DATA CLEANING PIPELINE
+   - Rename columns: "total_sales_($)" → "total_sales"
+   - Extract units: "8 oz" → 8, units → "oz" (separate columns)
+   - Validate all numeric columns during ingestion
+
+================================================================================
+
+[2025-11-30 14:55:00] SUCCESS: Created multi-file agent 179 with 3 sub-agents
+
+
+================================================================================
+
+ISSUE 4: CHART RENDERING FAILURE - Format Mismatch Between Backend and Frontend
+================================================================================
+DATE: 2025-11-30
+SEVERITY: High - Users experience silent failures (no error message, no chart display)
+
+SYMPTOM:
+--------
+- User uploads CSV files and creates agents with autoDashboard=true
+- Tiles are created and execute successfully (HTTP 200)
+- API returns valid JSON response with chart data
+- BUT: Nothing displays on the dashboard UI (no error, no chart, blank space)
+
+ROOT CAUSE: DATA FORMAT MISMATCH
+--------------------------------
+The backend API returns chart data in THIS format:
+{
+  "chart": {
+    "option": {
+      "columns": ["average_qty_espresso_shots"],
+      "data": [{"average_qty_espresso_shots": "2.0000000000000000"}],
+      "title": {"text": "Average Quantity..."}
+    }
+  }
+}
+
+But ECharts (the frontend charting library) EXPECTS this format:
+{
+  "xAxis": { "type": "category", "data": [...] },
+  "yAxis": { "type": "value" },
+  "series": [{ "type": "bar", "data": [...] }],
+  "title": { "text": "..." },
+  "tooltip": {...},
+  "legend": {...}
+}
+
+These formats are INCOMPATIBLE. The frontend silently ignores the malformed option.
+
+AFFECTED COMPONENTS:
+--------------------
+Backend (backend/server.py):
+  - Line ~1230-1271: Tile execution endpoint (/api/dashboard/tiles/{uuid}/execute)
+  - Current code wraps raw query results in chart object without transformation
+  - Returns { "chart": { "option": { "columns": [...], "data": [...] } } }
+
+Frontend (frontend/src/components/DashTiles.js):
+  - Line ~508-514: V3 tile handling code
+  - Receives columns+data format but passes directly to ECharts
+  - ECharts renderer rejects it silently (no error thrown)
+
+ECharts Renderer (frontend/src/components/EChartRenderer.js):
+  - Line ~19: Passes option to ReactECharts component
+  - No validation of option structure
+  - ReactECharts silently fails if option format is wrong
+
+IMPACT:
+-------
+- All V3 tiles with chart type show blank/no visualization
+- User sees "Nothing shows up" but no error message
+- Data IS being returned by API (confirmed in network tab)
+- Only rendering fails silently
+
+EXAMPLE FAILURES:
+-----------------
+1. Average Quantity tiles: return data but don't display
+2. Any aggregation (SUM, AVG, COUNT) tiles: data returned, nothing shown
+3. All chart-type tiles fail with this format mismatch
+
+SOLUTION APPROACHES:
+--------------------
+
+APPROACH 1 (Backend - RECOMMENDED):
+  Transform query results into proper ECharts format BEFORE returning
+  - Backend gets raw data: [{"col1": val1, "col2": val2}, ...]
+  - Transform into: { "xAxis": {...}, "yAxis": {...}, "series": [...] }
+  - Include proper chart configuration (title, tooltip, legend, etc.)
+  - Return properly formatted ECharts option object
+
+  Code location: backend/server.py, tile execution endpoint
+  Benefits: One-time fix, frontend doesn't need changes
+
+APPROACH 2 (Frontend):
+  Add transformation layer in DashTiles.js to convert columns+data → ECharts format
+  - Check if option has columns+data format
+  - Transform to proper ECharts structure
+  - Pass to ECharts renderer
+
+  Code location: frontend/src/components/DashTiles.js, runQuery function
+  Benefits: Frontend-only change, no backend dependency
+  Downside: Duplicates logic, harder to maintain
+
+APPROACH 3 (Both):
+  Add format detection + transformation on both sides
+  - Backend returns properly formatted data
+  - Frontend validates format and applies fallback transformation if needed
+  - Best resilience but more complex
+
+FRONTEND LOGGING ADDED:
+-----------------------
+Enhanced DashTiles.js with diagnostic logging that:
+1. Logs received chart structure to console
+2. Detects columns+data format (format mismatch)
+3. Displays user-friendly error message
+4. Stores error details in window.__lastChartFormatError for debugging
+
+User can now see error in browser console:
+  ⚠️ FORMAT MISMATCH DETECTED:
+     Backend returned: { columns, data, title } format
+     ECharts expects: { xAxis, yAxis, series, ... } format
+     This format cannot be rendered by ECharts directly!
+
+NEXT STEPS:
+-----------
+1. Decide on solution approach (backend vs frontend transformation)
+2. Implement data transformation logic
+3. Test with various chart types (bar, line, pie, etc.)
+4. Verify proper ECharts configuration (legend, tooltip, colors, etc.)
+5. Remove format mismatch error once transformation is working
+
+EXAMPLE: BACKEND TRANSFORMATION
+--------------------------------
+# Current code (broken):
+chart_data = [
+    {"menu_item": "Espresso", "qty": 10},
+    {"menu_item": "Latte", "qty": 15}
+]
+return {"chart": {"option": {"columns": [...], "data": chart_data}}}
+
+# Should be (fixed):
+return {
+    "chart": {
+        "option": {
+            "xAxis": {"type": "category", "data": ["Espresso", "Latte"]},
+            "yAxis": {"type": "value"},
+            "series": [{"type": "bar", "data": [10, 15]}],
+            "title": {"text": "Quantity by Item"},
+            "tooltip": {"trigger": "axis"},
+            "legend": {"data": ["Quantity"]}
+        }
+    }
+}
+
+DATABASE/CODE REFERENCES:
+-------------------------
+File: backend/server.py
+Line range: ~1230-1271 (tile execution endpoint)
+
+File: frontend/src/components/DashTiles.js
+Line range: ~508-514 (V3 tile handling), ~667 (chart renderer call)
+
+File: frontend/src/components/EChartRenderer.js
+Line range: ~19 (ReactECharts component)
+
+RELATED ERRORS:
+---------------
+This is distinct from:
+- SQL GENERATION ERRORS (queries with special chars, type casting issues)
+- HIERARCHICAL RESOLUTION ERRORS (agent table access issues) - FIXED
+- DATA FORMAT ERRORS (numeric fields stored as VARCHAR with units)
+
+This is purely a RENDERING ISSUE - data is correct, format is wrong.
+
+TESTING INSTRUCTIONS:
+---------------------
+1. Create multi-file agent with CSV files
+2. Click "Refresh" on a chart tile
+3. Open browser Developer Tools (F12)
+4. Look for console messages:
+   - "🎯 V3 Chart Response Received:" - shows what was returned
+   - "⚠️ FORMAT MISMATCH DETECTED:" - shows the problem
+5. Check Network tab to confirm HTTP 200 and valid JSON response
+6. Confirm error message appears in tile UI
+7. Check window.__lastChartFormatError in console for full diagnostic data
+
+================================================================================
+[2025-11-30 15:02:16] FRONTEND LOGGING ADDED
+- Enhanced DashTiles.js with chart format validation
+- Added console logging for format mismatch detection
+- Error details stored in window.__lastChartFormatError
+================================================================================
+
+================================================================================
+[2025-11-30 16:30:00] ✅ ISSUE 4 RESOLVED: CHART RENDERING FORMAT MISMATCH FIXED
+================================================================================
+
+FIX APPLIED: Modified EChartsTemplateBuilder._populate_table_chart()
+
+PROBLEM:
+--------
+The _populate_table_chart() method in tile_builder.py was returning invalid format:
+  { "columns": [...], "data": [...] }
+instead of proper ECharts format:
+  { "xAxis": {...}, "yAxis": {...}, "series": [...] }
+
+This caused charts to silently fail rendering on the frontend.
+
+SOLUTION IMPLEMENTED:
+---------------------
+File: backend/sql_agent/tile_generator/tile_builder.py (lines 300-370)
+Method: _populate_table_chart()
+
+Changes:
+1. Extract x_axis_column and y_axis_column from template
+2. Fallback to first two columns if not specified
+3. Build x_data and y_data arrays from query results
+4. Return proper ECharts configuration with:
+   - title: Chart title from template
+   - tooltip: Axis tooltip support
+   - xAxis: Category axis with data labels
+   - yAxis: Value axis for numeric data
+   - series: Bar chart with actual values
+
+Result: Table data now renders as bar charts with proper ECharts format
+
+TESTING RESULTS:
+----------------
+✅ Unit Tests (test_chart_builders_unit.py):
+   - test_build_simple_chart_bar: PASSED
+   - test_populate_table_chart_fixed: PASSED
+   - test_build_grouped_chart: PASSED
+   - test_populate_table_chart_no_columns_specified: PASSED
+
+✅ Integration Tests (test_chart_rendering_e2e.py):
+   - All 5 tiles tested return VALID ECharts format
+   - No columns+data format detected
+   - Option keys: ['title', 'tooltip', 'xAxis', 'yAxis', 'series']
+   - All tiles now render successfully
+
+IMPACT:
+-------
+- Dashboard tiles no longer show blank charts
+- Users see proper bar chart visualizations
+- Frontend logging confirms format is correct
+- Console shows "✅ V3 chart loaded successfully" (not "⚠️ FORMAT MISMATCH DETECTED")
+
+DEPLOYMENT:
+-----------
+Simply redeploy the updated backend code. No database migrations required.
+Existing tiles will automatically use the fixed _populate_table_chart() method
+when their cached SQL executes.
+
+VERIFICATION:
+-------------
+After deployment, users should:
+1. Click "Refresh" on tiles in the dashboard
+2. Charts should now display properly (not blank)
+3. Browser console should show "✅ V3 chart loaded successfully"
+4. No "⚠️ FORMAT MISMATCH DETECTED" errors
+
+FILES MODIFIED:
+---------------
+1. backend/sql_agent/tile_generator/tile_builder.py
+   - _populate_table_chart() method (FIXED)
+
+FILES CREATED:
+---------------
+1. backend/test/test_chart_builders_unit.py (NEW - unit tests)
+2. backend/test/test_chart_rendering_e2e.py (NEW - integration tests)
+
+PREVIOUS STATE vs FIXED STATE:
+------------------------------
+Before:
+  API Response: {"chart": {"option": {"columns": [...], "data": [...]}}}
+  Frontend: ECharts silently rejects format → blank chart
+  User sees: Nothing (no error, no chart)
+
+After:
+  API Response: {"chart": {"option": {"xAxis": {...}, "yAxis": {...}, "series": [...]}}}
+  Frontend: ECharts renders format correctly → bar chart
+  User sees: Proper chart visualization ✅
+
+ROOT CAUSE ANALYSIS:
+--------------------
+Two parallel chart generation systems existed:
+1. System A (chart_generation_node in nodes.py) - WORKING ✅
+   - Used when tiles have no cached SQL
+   - Generated proper ECharts format
+
+2. System B (EChartsTemplateBuilder in tile_builder.py) - BROKEN ❌
+   - Used when tiles have cached SQL (most common case!)
+   - _populate_table_chart() generated invalid columns+data format
+   - Other methods (bar, line, pie) worked correctly
+
+Fix ensures both systems now return proper ECharts format consistently.
+
+================================================================================
+[2025-11-30 17:30:00] ✅ FIX VERIFICATION COMPLETE
+================================================================================
+
+UNIT TEST RESULTS:
+------------------
+File: backend/test/test_chart_builders_unit.py
+Test 1: test_build_simple_chart_bar ✅ PASSED
+Test 2: test_populate_table_chart_fixed ✅ PASSED
+Test 3: test_build_grouped_chart ✅ PASSED
+Test 4: test_populate_table_chart_no_columns_specified ✅ PASSED
+
+Key Verification:
+- _populate_table_chart() no longer generates columns+data format
+- Unit tests confirm proper ECharts structure with xAxis, yAxis, series
+- Tests run in isolation (vacuum) without tile execution overhead
+
+INTEGRATION TEST RESULTS:
+------------------------
+File: backend/test/test_chart_rendering_e2e.py
+Test 1: test_tile_execution_returns_valid_echarts_format ✅ PASSED
+Test 2: test_multiple_tiles_all_valid_format ✅ PASSED
+
+Test Coverage: 5 tiles from production database
+All 5 tiles returned VALID ECharts format:
+✅ Tile 1: Option keys: ['title', 'tooltip', 'xAxis', 'yAxis', 'series']
+✅ Tile 2: Option keys: ['title', 'tooltip', 'xAxis', 'yAxis', 'series']
+✅ Tile 3: Option keys: ['title', 'tooltip', 'xAxis', 'yAxis', 'series']
+✅ Tile 4: Option keys: ['title', 'tooltip', 'xAxis', 'yAxis', 'series']
+✅ Tile 5: Option keys: ['title', 'tooltip', 'xAxis', 'yAxis', 'series']
+
+No 'columns' or 'data' keys detected in any tile response.
+
+DEPLOYMENT STATUS:
+------------------
+The fix is ready for immediate deployment:
+1. No database migrations required
+2. No configuration changes needed
+3. Simply redeploy backend code with updated tile_builder.py
+4. Existing tiles will use fixed _populate_table_chart() on next refresh
+
+IMPACT SUMMARY:
+---------------
+BEFORE FIX:
+- User uploads CSV → creates tiles
+- Tiles execute successfully (HTTP 200)
+- API returns data but chart format is invalid
+- ECharts silently rejects format
+- Dashboard shows blank charts with no error message
+- User confusion and poor experience
+
+AFTER FIX:
+- User uploads CSV → creates tiles
+- Tiles execute successfully (HTTP 200)
+- API returns data in proper ECharts format
+- ECharts renders format correctly
+- Dashboard shows proper bar chart visualizations
+- User sees expected results
+
+FILES MODIFIED:
+---------------
+1. backend/sql_agent/tile_generator/tile_builder.py
+   - _populate_table_chart() method (lines 300-370)
+   - Changed from invalid format to proper ECharts configuration
+
+2. backend/test/test_chart_builders_unit.py (NEW)
+   - Unit tests for chart building functions in isolation
+
+3. backend/test/test_chart_rendering_e2e.py (NEW)
+   - Integration tests for tile execution end-to-end flow
+
+RELATED FRONTEND CODE:
+---------------------
+frontend/src/components/DashTiles.js (lines 512-548)
+- Already has format validation and console logging
+- Diagnostic logging helps identify if format mismatch still occurs
+- User can check browser console for format status
+
+TESTING INSTRUCTIONS FOR VERIFICATION:
+---------------------------------------
+1. Start backend server: python server.py
+2. Run unit tests: python test/test_chart_builders_unit.py
+3. Run integration tests: python test/test_chart_rendering_e2e.py
+4. Manual UI testing:
+   a. Navigate to dashboard with multi-file agent tiles
+   b. Click "Refresh" on a chart tile
+   c. Observe bar chart renders properly (not blank)
+   d. Check browser console (F12) for "✅ V3 chart loaded successfully"
+   e. Confirm no "⚠️ FORMAT MISMATCH DETECTED" messages
+
+CONCLUSION:
+-----------
+The chart rendering format mismatch issue is RESOLVED. The backend now generates
+proper ECharts format for all tiles, both those with cached SQL and those without.
+All tests pass. Ready for production deployment.
+
+================================================================================

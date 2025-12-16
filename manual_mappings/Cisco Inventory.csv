@@ -1,0 +1,11 @@
+Task,Description
+Baseline Health Check,"Calculate the percentage of SKUs that are healthy (no stockout risk). Output: ""X% of inventory is healthy. Y% is at risk."""
+Identify Immediate Risks,"Find SKUs where Current Stock Quantity is less than Safety Stock Level. Output: List SKUs needing immediate attention. 
+Predict Future Stockouts,"For each SKU, calculate: Projected Inventory = (Current Stock Quantity + Pending Purchase Order Quantity) - (Open Customer Order Quantity + Sales Forecast Quantity) If Projected Inventory is less than or equal to Safety Stock Level, flag it as """"Stockout Risk: Yes"""". Output: Table of SKUs predicted to stock out."""
+Warehouse Risk Mapping,"Group risky SKUs by Storage Location. Output: Which warehouses are hotspots for stockouts."
+Supplier Risk Assessment,"For stockout SKUs, check Supplier Lead Time (Days). If Lead Time > 10 days, flag as ""High Supplier Risk"". Output: List SKUs needing escalation with suppliers."
+Detect Overstock Situations,"Identify SKUs where projected inventory is more than double the 30-day sales forecast. Output: List SKUs for inventory balancing."
+Sensitivity Test (+10% Demand),"Increase Sales Forecast Quantity by 10% for each SKU. Recalculate stockout risks and report any new risks."
+Expediting Recommendation,List SKUs that need expediting orders due to combined stockout risk and long supplier lead times
+Total Risk Quantification,Calculate the total quantity shortfall across all stockout-risk SKUs.
+Final Action Summary,"Summarize all findings into a prioritized action plan: Immediate reorder list Stock transfers between warehouses (if any) Emergency expedite orders Overstock redistribution plans" 

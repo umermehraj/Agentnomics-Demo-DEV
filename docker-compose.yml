@@ -1,0 +1,54 @@
+version: "3.9"
+
+services:
+  postgres:
+    image: postgres:15
+    container_name: agentnomics-postgres
+    environment:
+      POSTGRES_DB: agentnomics
+      POSTGRES_USER: postgres
+      POSTGRES_PASSWORD: agentnomics_password
+    ports:
+      - "5432:5432"
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U postgres"]
+      interval: 5s
+      timeout: 5s
+      retries: 5
+
+  frontend:
+    build:
+      context: ./frontend
+      args:
+        REACT_APP_API_URL: http://backend:5001
+    ports:
+      - "3000:3000"
+    volumes:
+      - ./frontend:/app            # live‑reload source
+      - /app/node_modules          # keep container copies of deps
+    depends_on:
+      - backend
+    environment:
+      - CHOKIDAR_USEPOLLING=true   # fixes file‑watching on Windows/WSL
+
+
+  backend:
+    build: ./backend
+    ports:
+      - "5001:5001"
+    volumes:
+      - ./backend:/app             # live‑reload source
+      - ./stores:/app/stores       # vector stores
+    depends_on:
+      postgres:
+        condition: service_healthy
+    environment:
+      - FLASK_DEBUG=1              # auto‑reload
+      - DATABASE_URL=postgresql://postgres:agentnomics_password@postgres:5432/agentnomics
+      - OPENAI_API_KEY=${OPENAI_API_KEY}
+      - LLAMA_CLOUD_API_KEY=${LLAMA_CLOUD_API_KEY}
+
+volumes:
+  postgres_data:

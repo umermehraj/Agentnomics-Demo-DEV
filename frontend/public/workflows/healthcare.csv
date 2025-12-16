@@ -1,0 +1,12 @@
+Task,Description,Analysis Query,Action Query
+Identify Preferred Suppliers,"Verify preferred suppliers for each SKU, contract terms, prices, lead times, and available quantities.","List preferred suppliers for each SKU, contract terms, prices, lead times, and available quantities.",email the list to [email]
+Price and Lead Time Analysis,"Compare current supplier price vs. market rates (if available). Flag expensive or long-lead-time SKUs, suggest alternate Suppliers","Compare current supplier price vs. market rates (if available). Flag expensive or long-lead-time SKUs, suggest alternate suppliers for these items",Generate the SAP ABAP code to move these SKUs to these new suppliers
+Monitor Open Purchase Orders,"Track outstanding POs, follow up on shipment schedules, and update delivery timelines.","List outstanding POs, follow up on shipment schedules, and update delivery timelines.",email the list to [email]
+Generate Procurement Summary Report,"Summarize today's procurements: SKUs ordered, suppliers used, delays flagged, approvals pending.","Summarize today's procurements: SKUs ordered, suppliers used, delays flagged, approvals pending.",email the list to [email]
+Recommend Purchase Orders,"From stockout-risk SKUs, create draft POs using preferred suppliers and MOQ rules.","From stockout-risk SKUs, create draft POs using preferred suppliers and MOQ rules.","From stockout-risk SKUs, create draft POs using preferred suppliers and MOQ rules. 
+Generate the POs in SAP ABAP and BAPI 
+Generate the actual ABAP code, don't just tell me how to do it"
+Contract Expiry Watchlist,Identify SKUs where supplier contracts are set to expire within 30 days.,Identify SKUs where supplier contracts are set to expire within 30 days.,email the list to [email]
+Alternate Supplier Suggestion,Recommend secondary vendors for SKUs where lead time or pricing is poor.,Recommend secondary vendors for SKUs where lead time or pricing is poor.,email the list to [email]
+Generate Supplier Scorecard,"Generate a Supplier Scorecard, applying weightage to each metric (40% delivery, 30% accuracy, 20% service, 10% price)","generate a supplier scorecard, apply weightage to each metric (40% delivery, 30% accuracy, 20% service, 10% price) and Generate overall vendor score (0–100)",email the list to [email]
+Generate SCAR ,Generate a Supplier Corrective Action Report for the bottom 10 suppliers,Generate a Supplier Corrective Action Report for the bottom 10 suppliers,email the list to [email]

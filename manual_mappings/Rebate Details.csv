@@ -1,0 +1,6 @@
+Category,Task,Description
+Rebate Details,Calculate total rebate value per distributor,Aggregate total rebate paid by Distributor across all agreements.
+Rebate Details,Compare rebate allocated vs. savings achieved,Compare allocated rebates vs. actual savings achieved across agreements.
+Rebate Details,Highlight agreements with zero or negative savings,List agreements where reported savings is zero or negative despite rebate allocation.
+Rebate Details,List materials with highest rebate value per unit,Rank materials by highest rebate paid per unit.
+Rebate Details,Identify agreements where ZEAC price exceeds final price,Identify agreements where ZEAC price is greater than the adjusted final price.

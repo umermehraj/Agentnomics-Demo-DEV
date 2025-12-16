@@ -1,0 +1,24 @@
+MenuItem,Ingredient1,Qty1,Ingredient2,Qty2,Ingredient3,Qty3,Ingredient4,Qty4
+Qamaria Latte,Espresso Shots,2,Steamed Milk,8 oz,Cardamom,0.25 tsp,Cinnamon,0.1 tsp
+Matcha Latte,Matcha Powder,1 tsp,Steamed Milk,8 oz,Sugar,0.5 tsp,,
+Cappuccino,Espresso Shots,2,Steamed Milk,4 oz,Frothed Milk,4 oz,,
+Pistachio Latte,Espresso Shots,2,Steamed Milk,8 oz,Pistachio Syrup,1 oz,,
+Mocha Latte,Espresso Shots,2,Steamed Milk,8 oz,Chocolate Syrup,1 oz,Cocoa Powder,0.25 tsp
+Latte,Espresso Shots,2,Steamed Milk,8 oz,,,,
+Cortado,Espresso Shots,2,Steamed Milk,2 oz,,,,
+Turkish Coffee,Finely Ground Coffee,1 tbsp,Water,4 oz,Cardamom,0.1 tsp,,
+Americano,Espresso Shots,2,Hot Water,6 oz,,,,
+Espresso,Espresso Shots,2,,,,,,
+Caramel Macchiato,Espresso Shots,2,Steamed Milk,8 oz,Caramel Syrup,1 oz,,
+Adeni Chai Latte,Black Tea,2 oz,Steamed Milk,6 oz,Cardamom,0.2 tsp,Cinnamon,0.1 tsp
+Iced Qamaria Latte,Espresso Shots,2,Cold Milk,8 oz,Cardamom,0.25 tsp,Ice,1 cup
+Iced Pistachio Latte,Espresso Shots,2,Cold Milk,8 oz,Pistachio Syrup,1 oz,Ice,1 cup
+Iced Matcha Latte,Matcha Powder,1 tsp,Cold Milk,8 oz,Sugar,0.5 tsp,Ice,1 cup
+Iced Americano,Espresso Shots,2,Cold Water,8 oz,,,Ice,1 cup
+Iced Mocha Latte,Espresso Shots,2,Cold Milk,8 oz,Chocolate Syrup,1 oz,Ice,1 cup
+Iced Caramel Macchiato,Espresso Shots,2,Cold Milk,8 oz,Caramel Syrup,1 oz,Ice,1 cup
+Adeni Tea,Black Tea,2 oz,Hot Water,6 oz,Cardamom,0.2 tsp,Cinnamon,0.1 tsp
+Mufawaar,Medium Roast Coffee,2 oz,Cardamom,0.2 tsp,Steamed Milk,4 oz,,
+Marib,Medium Roast Coffee,2 oz,Cardamom,0.2 tsp,Hot Water,4 oz,,
+Sana'a,Medium Roast Coffee,2 oz,Cardamom,0.2 tsp,Cinnamon,0.1 tsp,Hot Water,4 oz
+Juban,Coffee,1 oz,Qishr (cascara),1 oz,Cardamom,0.2 tsp,Cinnamon,0.1 tsp

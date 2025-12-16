@@ -1,0 +1,965 @@
+[
+  {
+    "id": 1,
+    "agent_label": "pricing-manager",
+    "prompt_text": "Highlight how price changes for QM78212 based on volume tiers (e.g., 1K, 10K, 100K units) with margin impact at each tier. Adjust pricing based on deal volume to ensure competitiveness and margin retention.",
+    "name": "Volume-Based Pricing",
+    "workflow_file": "workflows/pricing-manager.csv",
+    "created_at": "2025-09-17 23:26:40.574112",
+    "updated_at": "2025-09-17 23:26:40.574113"
+  },
+  {
+    "id": 2,
+    "agent_label": "pricing-manager",
+    "prompt_text": "Show similar past deals for Vivo Mobile for the same or related SKUs including price, customer, and margin achieved. Reference historical quotes to align pricing with precedent and avoid excessive deviation, show a chart of Price vs. Margin History for the past 8 quarters",
+    "name": "Historical Deal Insights",
+    "workflow_file": "workflows/pricing-manager.csv",
+    "created_at": "2025-09-17 23:26:40.574114",
+    "updated_at": "2025-09-17 23:26:40.574115"
+  },
+  {
+    "id": 3,
+    "agent_label": "pricing-manager",
+    "prompt_text": "Calculate expected margin based on target price and flag if below Floor of 10% or minimum threshold. Ensure proposed price maintains acceptable margins; revise if below threshold. List customer or distributor, product and volume",
+    "name": "Margin & Profitability Guidance",
+    "workflow_file": "workflows/pricing-manager.csv",
+    "created_at": "2025-09-17 23:26:40.574115",
+    "updated_at": "2025-09-17 23:26:40.574116"
+  },
+  {
+    "id": 4,
+    "agent_label": "pricing-manager",
+    "prompt_text": "Suggest analog pricing for new SKUs based on product family and cost-plus models; account for launch incentives. Use recommended analogs or guided ranges to price NPIs responsibly and competitively.",
+    "name": "NPI Pricing Support",
+    "workflow_file": "workflows/pricing-manager.csv",
+    "created_at": "2025-09-17 23:26:40.574116",
+    "updated_at": "2025-09-17 23:26:40.574117"
+  },
+  {
+    "id": 5,
+    "agent_label": "pricing-manager",
+    "prompt_text": "Flag proposed prices that fall below historical low, outside margin limits, or require special approval. Verify if the quote triggers red flags and adjust or prepare justification as needed.",
+    "name": "Quote Risk",
+    "workflow_file": "workflows/pricing-manager.csv",
+    "created_at": "2025-09-17 23:26:40.574117",
+    "updated_at": "2025-09-17 23:26:40.574118"
+  },
+  {
+    "id": 6,
+    "agent_label": "pricing-manager",
+    "prompt_text": "Indicate if the quote requires deal desk, finance, or VP approval based on pricing, margin, or volume rules. Prepare for approval if thresholds are exceeded or supporting documentation is needed.",
+    "name": "Quote Approvals",
+    "workflow_file": "workflows/pricing-manager.csv",
+    "created_at": "2025-09-17 23:26:40.574118",
+    "updated_at": "2025-09-17 23:26:40.574118"
+  },
+  {
+    "id": 7,
+    "agent_label": "compliance-manager",
+    "prompt_text": "Track every lot of raw material, component, and finished product, linking them to specific production batches to ensure traceability and accountability in case of defects or recalls. Relevant for ISO 9001, IATF 16949, and FDA 21 CFR Part 11.",
+    "name": "Lot Genealogy Traceability",
+    "workflow_file": "workflows/compliance-manager.csv",
+    "created_at": "2025-09-17 23:26:40.574119",
+    "updated_at": "2025-09-17 23:26:40.574119"
+  },
+  {
+    "id": 8,
+    "agent_label": "compliance-manager",
+    "prompt_text": "Log non-conformances in real time, categorize by severity, assign corrective actions, and track closure. Supports ISO 9001 and AS9100 compliance by documenting the resolution of product and process deviations.",
+    "name": "Non-Conformance Tracking",
+    "workflow_file": "workflows/compliance-manager.csv",
+    "created_at": "2025-09-17 23:26:40.574120",
+    "updated_at": "2025-09-17 23:26:40.574120"
+  },
+  {
+    "id": 9,
+    "agent_label": "compliance-manager",
+    "prompt_text": "Ensure that new or modified products pass a rigorous first article inspection before production. Track FAI records, link to specific SKUs, and generate electronic certificates of conformance (CoC).",
+    "name": "First Article Inspection (FAI) Management",
+    "workflow_file": "workflows/compliance-manager.csv",
+    "created_at": "2025-09-17 23:26:40.574120",
+    "updated_at": "2025-09-17 23:26:40.574121"
+  },
+  {
+    "id": 10,
+    "agent_label": "compliance-manager",
+    "prompt_text": "Maintain a tamper-proof log of all changes to quality data, including user IDs, timestamps, and descriptions of modifications. Supports ISO 9001 and FDA 21 CFR Part 11 requirements for data integrity.",
+    "name": "Audit Trail and Change Tracking",
+    "workflow_file": "workflows/compliance-manager.csv",
+    "created_at": "2025-09-17 23:26:40.574121",
+    "updated_at": "2025-09-17 23:26:40.574121"
+  },
+  {
+    "id": 11,
+    "agent_label": "compliance-manager",
+    "prompt_text": "Monitor supplier certifications such as ISO 9001, REACH, RoHS, and conflict minerals reporting. Alert sourcing teams to expiring or missing certifications.",
+    "name": "Supplier Certification Tracking",
+    "workflow_file": "workflows/compliance-manager.csv",
+    "created_at": "2025-09-17 23:26:40.574122",
+    "updated_at": "2025-09-17 23:26:40.574122"
+  },
+  {
+    "id": 12,
+    "agent_label": "compliance-manager",
+    "prompt_text": "Verify that production steps are executed in the correct order, including inspections and approvals, and log any skipped steps or overrides as exceptions.",
+    "name": "Process Compliance Monitoring",
+    "workflow_file": "workflows/compliance-manager.csv",
+    "created_at": "2025-09-17 23:26:40.574123",
+    "updated_at": "2025-09-17 23:26:40.574123"
+  },
+  {
+    "id": 13,
+    "agent_label": "compliance-manager",
+    "prompt_text": "Simulate recall scenarios by identifying affected lots based on defective components or materials and tracing their flow through production and distribution.",
+    "name": "Recall Readiness Assessment",
+    "workflow_file": "workflows/compliance-manager.csv",
+    "created_at": "2025-09-17 23:26:40.574123",
+    "updated_at": "2025-09-17 23:26:40.574124"
+  },
+  {
+    "id": 14,
+    "agent_label": "compliance-manager",
+    "prompt_text": "Track calibration schedules for equipment and verify that all measurements taken during production were within acceptable calibration windows.",
+    "name": "Calibration Compliance",
+    "workflow_file": "workflows/compliance-manager.csv",
+    "created_at": "2025-09-17 23:26:40.574124",
+    "updated_at": "2025-09-17 23:26:40.574125"
+  },
+  {
+    "id": 15,
+    "agent_label": "compliance-manager",
+    "prompt_text": "Identify anomalies in electronic batch records, such as missing data, duplicate entries, or unauthorized edits, ensuring compliance with FDA data integrity guidelines.",
+    "name": "Data Integrity Checks",
+    "workflow_file": "workflows/compliance-manager.csv",
+    "created_at": "2025-09-17 23:26:40.574125",
+    "updated_at": "2025-09-17 23:26:40.574125"
+  },
+  {
+    "id": 16,
+    "agent_label": "compliance-manager",
+    "prompt_text": "Generate a compliance scorecard summarizing the number of non-conformances, open corrective actions, overdue FAI reports, and expiring certifications for each supplier or product line.",
+    "name": "Compliance Scorecard",
+    "workflow_file": "workflows/compliance-manager.csv",
+    "created_at": "2025-09-17 23:26:40.574126",
+    "updated_at": "2025-09-17 23:26:40.574126"
+  },
+  {
+    "id": 17,
+    "agent_label": "procurement-manager",
+    "prompt_text": "Identify SKUs needing procurement based on stockout risks, generate requisitions in my SAP system",
+    "name": "Address Stockout Risks",
+    "workflow_file": "workflows/procurement-manager.csv",
+    "created_at": "2025-09-17 23:26:40.574126",
+    "updated_at": "2025-09-17 23:26:40.574127"
+  },
+  {
+    "id": 18,
+    "agent_label": "procurement-manager",
+    "prompt_text": "Verify preferred suppliers for each SKU, contract terms, prices, lead times, and available quantities.",
+    "name": "Identify Preferred Suppliers",
+    "workflow_file": "workflows/procurement-manager.csv",
+    "created_at": "2025-09-17 23:26:40.574127",
+    "updated_at": "2025-09-17 23:26:40.574128"
+  },
+  {
+    "id": 19,
+    "agent_label": "procurement-manager",
+    "prompt_text": "Compare current supplier price vs. market rates (if available). Flag expensive or long-lead-time SKUs, suggest alternate Suppliers",
+    "name": "Price and Lead Time Analysis",
+    "workflow_file": "workflows/procurement-manager.csv",
+    "created_at": "2025-09-17 23:26:40.574128",
+    "updated_at": "2025-09-17 23:26:40.574128"
+  },
+  {
+    "id": 20,
+    "agent_label": "procurement-manager",
+    "prompt_text": "Draft Purchase Requisitions (PRs) for required materials: SKU, quantity, supplier, expected delivery date.",
+    "name": "Create Purchase Requisition Proposals",
+    "workflow_file": "workflows/procurement-manager.csv",
+    "created_at": "2025-09-17 23:26:40.574129",
+    "updated_at": "2025-09-17 23:26:40.574129"
+  },
+  {
+    "id": 21,
+    "agent_label": "procurement-manager",
+    "prompt_text": "Route high-value or non-standard purchases to managers for approval. (Thresholds based on company policy.)",
+    "name": "Request Internal Approval (if needed)",
+    "workflow_file": "workflows/procurement-manager.csv",
+    "created_at": "2025-09-17 23:26:40.574129",
+    "updated_at": "2025-09-17 23:26:40.574130"
+  },
+  {
+    "id": 22,
+    "agent_label": "procurement-manager",
+    "prompt_text": "Issue formal Purchase Orders (POs) to suppliers through SAP or Ariba.",
+    "name": "Convert Approved PRs to Purchase Orders (POs)",
+    "workflow_file": "workflows/procurement-manager.csv",
+    "created_at": "2025-09-17 23:26:40.574130",
+    "updated_at": "2025-09-17 23:26:40.574131"
+  },
+  {
+    "id": 23,
+    "agent_label": "procurement-manager",
+    "prompt_text": "Track outstanding POs, follow up on shipment schedules, and update delivery timelines.",
+    "name": "Monitor Open Purchase Orders",
+    "workflow_file": "workflows/procurement-manager.csv",
+    "created_at": "2025-09-17 23:26:40.574131",
+    "updated_at": "2025-09-17 23:26:40.574131"
+  },
+  {
+    "id": 24,
+    "agent_label": "procurement-manager",
+    "prompt_text": "Expedite critical items, negotiate partial shipments, or escalate vendor non-compliance.",
+    "name": "Handle Exceptions and Escalations",
+    "workflow_file": "workflows/procurement-manager.csv",
+    "created_at": "2025-09-17 23:26:40.574132",
+    "updated_at": "2025-09-17 23:26:40.574132"
+  },
+  {
+    "id": 25,
+    "agent_label": "procurement-manager",
+    "prompt_text": "Communicate purchase orders, delivery confirmations, disputes, and issues with suppliers.",
+    "name": "Send Supplier Communications",
+    "workflow_file": "workflows/procurement-manager.csv",
+    "created_at": "2025-09-17 23:26:40.574133",
+    "updated_at": "2025-09-17 23:26:40.574133"
+  },
+  {
+    "id": 26,
+    "agent_label": "procurement-manager",
+    "prompt_text": "Summarize today's procurements: SKUs ordered, suppliers used, delays flagged, approvals pending.",
+    "name": "Generate Procurement Summary Report",
+    "workflow_file": "workflows/procurement-manager.csv",
+    "created_at": "2025-09-17 23:26:40.574133",
+    "updated_at": "2025-09-17 23:26:40.574134"
+  },
+  {
+    "id": 27,
+    "agent_label": "procurement-manager",
+    "prompt_text": "From stockout-risk SKUs, create draft POs using preferred suppliers and MOQ rules.",
+    "name": "Recommend Purchase Orders",
+    "workflow_file": "workflows/procurement-manager.csv",
+    "created_at": "2025-09-17 23:26:40.574134",
+    "updated_at": "2025-09-17 23:26:40.574134"
+  },
+  {
+    "id": 28,
+    "agent_label": "procurement-manager",
+    "prompt_text": "Identify SKUs where supplier contracts are set to expire within 30 days.",
+    "name": "Contract Expiry Watchlist",
+    "workflow_file": "workflows/procurement-manager.csv",
+    "created_at": "2025-09-17 23:26:40.574135",
+    "updated_at": "2025-09-17 23:26:40.574135"
+  },
+  {
+    "id": 29,
+    "agent_label": "procurement-manager",
+    "prompt_text": "Recommend secondary vendors for SKUs where lead time or pricing is poor.",
+    "name": "Alternate Supplier Suggestion",
+    "workflow_file": "workflows/procurement-manager.csv",
+    "created_at": "2025-09-17 23:26:40.574136",
+    "updated_at": "2025-09-17 23:26:40.574136"
+  },
+  {
+    "id": 30,
+    "agent_label": "store-manager",
+    "prompt_text": "Drive product bundling and cross-sell offers (e.g., 'Buy Wireless Charger, get 20% off Power Bank')",
+    "name": "Customers who buy X also tend to buy Y",
+    "workflow_file": "workflows/store-manager.csv",
+    "created_at": "2025-09-17 23:26:40.574136",
+    "updated_at": "2025-09-17 23:26:40.574137"
+  },
+  {
+    "id": 31,
+    "agent_label": "store-manager",
+    "prompt_text": "Compare average number of items per transaction in T-Mobile vs convenience stores to identify upsell opportunities",
+    "name": "Average basket size by store type",
+    "workflow_file": "workflows/store-manager.csv",
+    "created_at": "2025-09-17 23:26:40.574137",
+    "updated_at": "2025-09-17 23:26:40.574137"
+  },
+  {
+    "id": 32,
+    "agent_label": "store-manager",
+    "prompt_text": "Tailor promotions and stock levels (e.g., Coffee sells more 6\u20139am, Chargers after 5pm)",
+    "name": "Top-selling products by store type and time of day",
+    "workflow_file": "workflows/store-manager.csv",
+    "created_at": "2025-09-17 23:26:40.574138",
+    "updated_at": "2025-09-17 23:26:40.574138"
+  },
+  {
+    "id": 33,
+    "agent_label": "store-manager",
+    "prompt_text": "Identify products to phase out or discount to reduce dead inventory",
+    "name": "Low-performing SKUs by store and month",
+    "workflow_file": "workflows/store-manager.csv",
+    "created_at": "2025-09-17 23:26:40.574139",
+    "updated_at": "2025-09-17 23:26:40.574139"
+  },
+  {
+    "id": 34,
+    "agent_label": "store-manager",
+    "prompt_text": "Optimize staffing and shift schedules at each store",
+    "name": "Peak transaction hours by location",
+    "workflow_file": "workflows/store-manager.csv",
+    "created_at": "2025-09-17 23:26:40.574139",
+    "updated_at": "2025-09-17 23:26:40.574140"
+  },
+  {
+    "id": 35,
+    "agent_label": "store-manager",
+    "prompt_text": "Analyze how unit price affects sales volume to refine pricing strategy",
+    "name": "Price sensitivity by product category",
+    "workflow_file": "workflows/store-manager.csv",
+    "created_at": "2025-09-17 23:26:40.574140",
+    "updated_at": "2025-09-17 23:26:40.574140"
+  },
+  {
+    "id": 36,
+    "agent_label": "store-manager",
+    "prompt_text": "Identify loyal customers for targeted loyalty campaigns",
+    "name": "Repeat purchase behavior by customer",
+    "workflow_file": "workflows/store-manager.csv",
+    "created_at": "2025-09-17 23:26:40.574141",
+    "updated_at": "2025-09-17 23:26:40.574141"
+  },
+  {
+    "id": 37,
+    "agent_label": "store-manager",
+    "prompt_text": "Segment customers by what they buy (e.g., tech-savvy vs essentials-only) and personalize marketing",
+    "name": "Product preferences by customer segment",
+    "workflow_file": "workflows/store-manager.csv",
+    "created_at": "2025-09-17 23:26:40.574142",
+    "updated_at": "2025-09-17 23:26:40.574142"
+  },
+  {
+    "id": 38,
+    "agent_label": "store-manager",
+    "prompt_text": "Focus sales efforts and promotions on high-margin products",
+    "name": "Gross margin by product and store type",
+    "workflow_file": "workflows/store-manager.csv",
+    "created_at": "2025-09-17 23:26:40.574142",
+    "updated_at": "2025-09-17 23:26:40.574143"
+  },
+  {
+    "id": 39,
+    "agent_label": "store-manager",
+    "prompt_text": "Evaluate effectiveness of bundling promotions (e.g., phone + case + screen protector)",
+    "name": "Sales uplift from product bundles",
+    "workflow_file": "workflows/store-manager.csv",
+    "created_at": "2025-09-17 23:26:40.574143",
+    "updated_at": "2025-09-17 23:26:40.574143"
+  },
+  {
+    "id": 40,
+    "agent_label": "rebate-agreements",
+    "prompt_text": "List all rebate agreements that are expired, inactive, or missing valid-to dates.",
+    "name": "Identify expired or inactive rebate agreements",
+    "workflow_file": "workflows/rebate-agreements.csv",
+    "created_at": "2025-09-17 23:26:40.574144",
+    "updated_at": "2025-09-17 23:26:40.574144"
+  },
+  {
+    "id": 41,
+    "agent_label": "rebate-agreements",
+    "prompt_text": "Identify duplicate rebate agreement numbers or agreements with conflicting quote references.",
+    "name": "Check for duplicate or conflicting agreement numbers",
+    "workflow_file": "workflows/rebate-agreements.csv",
+    "created_at": "2025-09-17 23:26:40.574145",
+    "updated_at": "2025-09-17 23:26:40.574145"
+  },
+  {
+    "id": 42,
+    "agent_label": "rebate-agreements",
+    "prompt_text": "Find rebate agreements missing Customer, Quote, or Material fields.",
+    "name": "Find agreements missing key fields like Quote or Customer",
+    "workflow_file": "workflows/rebate-agreements.csv",
+    "created_at": "2025-09-17 23:26:40.574145",
+    "updated_at": "2025-09-17 23:26:40.574146"
+  },
+  {
+    "id": 43,
+    "agent_label": "rebate-agreements",
+    "prompt_text": "Flag agreements where Material Rebate Rate exceeds policy threshold of 10%.",
+    "name": "Analyze rebate rates exceeding allowed policy thresholds",
+    "workflow_file": "workflows/rebate-agreements.csv",
+    "created_at": "2025-09-17 23:26:40.574146",
+    "updated_at": "2025-09-17 23:26:40.574146"
+  },
+  {
+    "id": 44,
+    "agent_label": "rebate-agreements",
+    "prompt_text": "Check that all rebate accruals occurred within the agreement's validity period.",
+    "name": "Check alignment between agreement validity and transaction dates",
+    "workflow_file": "workflows/rebate-agreements.csv",
+    "created_at": "2025-09-17 23:26:40.574147",
+    "updated_at": "2025-09-17 23:26:40.574147"
+  },
+  {
+    "id": 45,
+    "agent_label": "rebate-agreements",
+    "prompt_text": "List active agreements with no associated rebate transactions or shipped quantity.",
+    "name": "Detect agreements marked active but not linked to shipped transactions",
+    "workflow_file": "workflows/rebate-agreements.csv",
+    "created_at": "2025-09-17 23:26:40.574147",
+    "updated_at": "2025-09-17 23:26:40.574148"
+  },
+  {
+    "id": 46,
+    "agent_label": "warehouse-manager",
+    "prompt_text": "Get the list of incoming shipments (POs, transfers) scheduled for today",
+    "name": "Review Inbound Schedule",
+    "workflow_file": "workflows/warehouse-manager.csv",
+    "created_at": "2025-09-17 23:26:40.574148",
+    "updated_at": "2025-09-17 23:26:40.574149"
+  },
+  {
+    "id": 47,
+    "agent_label": "warehouse-manager",
+    "prompt_text": "Recommend optimal locations for storing inbound goods",
+    "name": "Plan Put-Away Activities",
+    "workflow_file": "workflows/warehouse-manager.csv",
+    "created_at": "2025-09-17 23:26:40.574149",
+    "updated_at": "2025-09-17 23:26:40.574149"
+  },
+  {
+    "id": 48,
+    "agent_label": "warehouse-manager",
+    "prompt_text": "Analyze today\u2019s outbound orders and required pick tasks",
+    "name": "Assess Picking and Packing Workload",
+    "workflow_file": "workflows/warehouse-manager.csv",
+    "created_at": "2025-09-17 23:26:40.574150",
+    "updated_at": "2025-09-17 23:26:40.574150"
+  },
+  {
+    "id": 49,
+    "agent_label": "warehouse-manager",
+    "prompt_text": "Compare expected vs. actual bin quantities",
+    "name": "Detect Inventory Discrepancies",
+    "workflow_file": "workflows/warehouse-manager.csv",
+    "created_at": "2025-09-17 23:26:40.574150",
+    "updated_at": "2025-09-17 23:26:40.574151"
+  },
+  {
+    "id": 50,
+    "agent_label": "warehouse-manager",
+    "prompt_text": "Find SKUs not moved in X days",
+    "name": "Identify Slow-Moving or Aging Inventory",
+    "workflow_file": "workflows/warehouse-manager.csv",
+    "created_at": "2025-09-17 23:26:40.574151",
+    "updated_at": "2025-09-17 23:26:40.574152"
+  },
+  {
+    "id": 51,
+    "agent_label": "warehouse-manager",
+    "prompt_text": "Recommend re-slotting of high-velocity items closer to pack stations",
+    "name": "Optimize Storage Layout",
+    "workflow_file": "workflows/warehouse-manager.csv",
+    "created_at": "2025-09-17 23:26:40.574152",
+    "updated_at": "2025-09-17 23:26:40.574152"
+  },
+  {
+    "id": 52,
+    "agent_label": "warehouse-manager",
+    "prompt_text": "Output task queue for receiving, picking, put-away, cycle counting",
+    "name": "Generate Task Assignments",
+    "workflow_file": "workflows/warehouse-manager.csv",
+    "created_at": "2025-09-17 23:26:40.574153",
+    "updated_at": "2025-09-17 23:26:40.574153"
+  },
+  {
+    "id": 53,
+    "agent_label": "warehouse-manager",
+    "prompt_text": "Monitor metrics like order fulfillment rate, dock-to-stock time, picking accuracy",
+    "name": "Track Warehouse KPIs",
+    "workflow_file": "workflows/warehouse-manager.csv",
+    "created_at": "2025-09-17 23:26:40.574153",
+    "updated_at": "2025-09-17 23:26:40.574154"
+  },
+  {
+    "id": 54,
+    "agent_label": "warehouse-manager",
+    "prompt_text": "Detect and react to blocked aisles, damaged racks, or delayed trucks",
+    "name": "Exception Handling",
+    "workflow_file": "workflows/warehouse-manager.csv",
+    "created_at": "2025-09-17 23:26:40.574154",
+    "updated_at": "2025-09-17 23:26:40.574154"
+  },
+  {
+    "id": 55,
+    "agent_label": "warehouse-manager",
+    "prompt_text": "Generate report with SKUs received, orders picked, exceptions resolved",
+    "name": "End-of-Day Summary",
+    "workflow_file": "workflows/warehouse-manager.csv",
+    "created_at": "2025-09-17 23:26:40.574155",
+    "updated_at": "2025-09-17 23:26:40.574155"
+  },
+  {
+    "id": 56,
+    "agent_label": "warehouse-manager",
+    "prompt_text": "Identify 10 SKUs that need re-slotting due to rising pick frequency.",
+    "name": "Re-slotting SKUs",
+    "workflow_file": "workflows/warehouse-manager.csv",
+    "created_at": "2025-09-17 23:26:40.574156",
+    "updated_at": "2025-09-17 23:26:40.574156"
+  },
+  {
+    "id": 57,
+    "agent_label": "warehouse-manager",
+    "prompt_text": "Generate today's put-away task list for Receiving Dock 2.",
+    "name": "Put-away Task List",
+    "workflow_file": "workflows/warehouse-manager.csv",
+    "created_at": "2025-09-17 23:26:40.574156",
+    "updated_at": "2025-09-17 23:26:40.574157"
+  },
+  {
+    "id": 58,
+    "agent_label": "warehouse-manager",
+    "prompt_text": "Which SKUs have been idle in high-traffic zones for over 30 days?",
+    "name": "Idle SKUs",
+    "workflow_file": "workflows/warehouse-manager.csv",
+    "created_at": "2025-09-17 23:26:40.574157",
+    "updated_at": "2025-09-17 23:26:40.574157"
+  },
+  {
+    "id": 59,
+    "agent_label": "warehouse-manager",
+    "prompt_text": "Highlight all orders at risk of missing SLA due to picker backlog",
+    "name": "SLA Risk",
+    "workflow_file": "workflows/warehouse-manager.csv",
+    "created_at": "2025-09-17 23:26:40.574158",
+    "updated_at": "2025-09-17 23:26:40.574158"
+  },
+  {
+    "id": 60,
+    "agent_label": "healthcare",
+    "prompt_text": "Verify preferred suppliers for each SKU, contract terms, prices, lead times, and available quantities.",
+    "name": "Identify Preferred Suppliers",
+    "workflow_file": "workflows/healthcare.csv",
+    "created_at": "2025-09-17 23:26:40.574159",
+    "updated_at": "2025-09-17 23:26:40.574159"
+  },
+  {
+    "id": 61,
+    "agent_label": "healthcare",
+    "prompt_text": "Compare current supplier price vs. market rates (if available). Flag expensive or long-lead-time SKUs, suggest alternate Suppliers",
+    "name": "Price and Lead Time Analysis",
+    "workflow_file": "workflows/healthcare.csv",
+    "created_at": "2025-09-17 23:26:40.574159",
+    "updated_at": "2025-09-17 23:26:40.574160"
+  },
+  {
+    "id": 62,
+    "agent_label": "healthcare",
+    "prompt_text": "Track outstanding POs, follow up on shipment schedules, and update delivery timelines.",
+    "name": "Monitor Open Purchase Orders",
+    "workflow_file": "workflows/healthcare.csv",
+    "created_at": "2025-09-17 23:26:40.574160",
+    "updated_at": "2025-09-17 23:26:40.574160"
+  },
+  {
+    "id": 63,
+    "agent_label": "healthcare",
+    "prompt_text": "Summarize today's procurements: SKUs ordered, suppliers used, delays flagged, approvals pending.",
+    "name": "Generate Procurement Summary Report",
+    "workflow_file": "workflows/healthcare.csv",
+    "created_at": "2025-09-17 23:26:40.574161",
+    "updated_at": "2025-09-17 23:26:40.574161"
+  },
+  {
+    "id": 64,
+    "agent_label": "healthcare",
+    "prompt_text": "From stockout-risk SKUs, create draft POs using preferred suppliers and MOQ rules.",
+    "name": "Recommend Purchase Orders",
+    "workflow_file": "workflows/healthcare.csv",
+    "created_at": "2025-09-17 23:26:40.574162",
+    "updated_at": "2025-09-17 23:26:40.574162"
+  },
+  {
+    "id": 65,
+    "agent_label": "healthcare",
+    "prompt_text": "Identify SKUs where supplier contracts are set to expire within 30 days.",
+    "name": "Contract Expiry Watchlist",
+    "workflow_file": "workflows/healthcare.csv",
+    "created_at": "2025-09-17 23:26:40.574162",
+    "updated_at": "2025-09-17 23:26:40.574163"
+  },
+  {
+    "id": 66,
+    "agent_label": "healthcare",
+    "prompt_text": "Recommend secondary vendors for SKUs where lead time or pricing is poor.",
+    "name": "Alternate Supplier Suggestion",
+    "workflow_file": "workflows/healthcare.csv",
+    "created_at": "2025-09-17 23:26:40.574163",
+    "updated_at": "2025-09-17 23:26:40.574163"
+  },
+  {
+    "id": 67,
+    "agent_label": "healthcare",
+    "prompt_text": "Generate a Supplier Scorecard, applying weightage to each metric (40% delivery, 30% accuracy, 20% service, 10% price)",
+    "name": "Generate Supplier Scorecard",
+    "workflow_file": "workflows/healthcare.csv",
+    "created_at": "2025-09-17 23:26:40.574164",
+    "updated_at": "2025-09-17 23:26:40.574164"
+  },
+  {
+    "id": 68,
+    "agent_label": "healthcare",
+    "prompt_text": "Generate a Supplier Corrective Action Report for the bottom 10 suppliers",
+    "name": "Generate SCAR",
+    "workflow_file": "workflows/healthcare.csv",
+    "created_at": "2025-09-17 23:26:40.574165",
+    "updated_at": "2025-09-17 23:26:40.574165"
+  },
+  {
+    "id": 69,
+    "agent_label": "inventory-manager",
+    "prompt_text": "Calculate the percentage of SKUs that are healthy (no stockout risk). Output: \"X% of inventory is healthy. Y% is at risk.\"",
+    "name": "Baseline Health Check",
+    "workflow_file": "workflows/inventory-manager.csv",
+    "created_at": "2025-09-17 23:26:40.574165",
+    "updated_at": "2025-09-17 23:26:40.574166"
+  },
+  {
+    "id": 70,
+    "agent_label": "inventory-manager",
+    "prompt_text": "Find SKUs where Current Stock Quantity is less than Safety Stock Level. Output: List SKUs needing immediate attention. \nPredict Future Stockouts,For each SKU",
+    "name": "Identify Immediate Risks",
+    "workflow_file": "workflows/inventory-manager.csv",
+    "created_at": "2025-09-17 23:26:40.574166",
+    "updated_at": "2025-09-17 23:26:40.574166"
+  },
+  {
+    "id": 71,
+    "agent_label": "inventory-manager",
+    "prompt_text": "Group risky SKUs by Storage Location. Output: Which warehouses are hotspots for stockouts.",
+    "name": "Warehouse Risk Mapping",
+    "workflow_file": "workflows/inventory-manager.csv",
+    "created_at": "2025-09-17 23:26:40.574167",
+    "updated_at": "2025-09-17 23:26:40.574167"
+  },
+  {
+    "id": 72,
+    "agent_label": "inventory-manager",
+    "prompt_text": "For stockout SKUs, check Supplier Lead Time (Days). If Lead Time > 10 days, flag as \"High Supplier Risk\". Output: List SKUs needing escalation with suppliers.",
+    "name": "Supplier Risk Assessment",
+    "workflow_file": "workflows/inventory-manager.csv",
+    "created_at": "2025-09-17 23:26:40.574168",
+    "updated_at": "2025-09-17 23:26:40.574168"
+  },
+  {
+    "id": 73,
+    "agent_label": "inventory-manager",
+    "prompt_text": "Identify SKUs where projected inventory is more than double the 30-day sales forecast. Output: List SKUs for inventory balancing.",
+    "name": "Detect Overstock Situations",
+    "workflow_file": "workflows/inventory-manager.csv",
+    "created_at": "2025-09-17 23:26:40.574168",
+    "updated_at": "2025-09-17 23:26:40.574169"
+  },
+  {
+    "id": 74,
+    "agent_label": "inventory-manager",
+    "prompt_text": "Increase Sales Forecast Quantity by 10% for each SKU. Recalculate stockout risks and report any new risks.",
+    "name": "Sensitivity Test (+10% Demand)",
+    "workflow_file": "workflows/inventory-manager.csv",
+    "created_at": "2025-09-17 23:26:40.574169",
+    "updated_at": "2025-09-17 23:26:40.574169"
+  },
+  {
+    "id": 75,
+    "agent_label": "inventory-manager",
+    "prompt_text": "List SKUs that need expediting orders due to combined stockout risk and long supplier lead times",
+    "name": "Expediting Recommendation",
+    "workflow_file": "workflows/inventory-manager.csv",
+    "created_at": "2025-09-17 23:26:40.574170",
+    "updated_at": "2025-09-17 23:26:40.574170"
+  },
+  {
+    "id": 76,
+    "agent_label": "inventory-manager",
+    "prompt_text": "Calculate the total quantity shortfall across all stockout-risk SKUs.",
+    "name": "Total Risk Quantification",
+    "workflow_file": "workflows/inventory-manager.csv",
+    "created_at": "2025-09-17 23:26:40.574171",
+    "updated_at": "2025-09-17 23:26:40.574171"
+  },
+  {
+    "id": 77,
+    "agent_label": "inventory-manager",
+    "prompt_text": "Summarize all findings into a prioritized action plan: Immediate reorder list Stock transfers between warehouses (if any) Emergency expedite orders Overstock redistribution plans",
+    "name": "Final Action Summary",
+    "workflow_file": "workflows/inventory-manager.csv",
+    "created_at": "2025-09-17 23:26:40.574171",
+    "updated_at": "2025-09-17 23:26:40.574172"
+  },
+  {
+    "id": 78,
+    "agent_label": "rebate-margins",
+    "prompt_text": "Rank customers by total rebate-linked quantity shipped.",
+    "name": "Identify customers with the highest shipped rebate quantities",
+    "workflow_file": "workflows/rebate-margins.csv",
+    "created_at": "2025-09-17 23:26:40.574172",
+    "updated_at": "2025-09-17 23:26:40.574173"
+  },
+  {
+    "id": 79,
+    "agent_label": "rebate-margins",
+    "prompt_text": "Calculate average rebate per unit by Product Family.",
+    "name": "Calculate average rebate per unit by product family",
+    "workflow_file": "workflows/rebate-margins.csv",
+    "created_at": "2025-09-17 23:26:40.574173",
+    "updated_at": "2025-09-17 23:26:40.574173"
+  },
+  {
+    "id": 80,
+    "agent_label": "rebate-margins",
+    "prompt_text": "List materials with different rebate rates across multiple agreements.",
+    "name": "Detect materials with inconsistent rebate rates across agreements",
+    "workflow_file": "workflows/rebate-margins.csv",
+    "created_at": "2025-09-17 23:26:40.574174",
+    "updated_at": "2025-09-17 23:26:40.574174"
+  },
+  {
+    "id": 81,
+    "agent_label": "rebate-margins",
+    "prompt_text": "Group total savings by FY QTR and show rebate contribution trends.",
+    "name": "Group savings by fiscal quarter",
+    "workflow_file": "workflows/rebate-margins.csv",
+    "created_at": "2025-09-17 23:26:40.574174",
+    "updated_at": "2025-09-17 23:26:40.574175"
+  },
+  {
+    "id": 82,
+    "agent_label": "rebate-margins",
+    "prompt_text": "List worst-case allocated rebates by Customer and Agreement.",
+    "name": "Rank worst-case rebates by agreement or customer",
+    "workflow_file": "workflows/rebate-margins.csv",
+    "created_at": "2025-09-17 23:26:40.574175",
+    "updated_at": "2025-09-17 23:26:40.574175"
+  },
+  {
+    "id": 83,
+    "agent_label": "rebate-margins",
+    "prompt_text": "Compare allocated rebate and final pricing per material for anomalies.",
+    "name": "Compare allocated rebate vs. final price per material",
+    "workflow_file": "workflows/rebate-margins.csv",
+    "created_at": "2025-09-17 23:26:40.574176",
+    "updated_at": "2025-09-17 23:26:40.574176"
+  },
+  {
+    "id": 84,
+    "agent_label": "rebate-margins",
+    "prompt_text": "Track quarterly rebate volume growth per customer.",
+    "name": "Track rebate volume growth by customer over time",
+    "workflow_file": "workflows/rebate-margins.csv",
+    "created_at": "2025-09-17 23:26:40.574177",
+    "updated_at": "2025-09-17 23:26:40.574177"
+  },
+  {
+    "id": 85,
+    "agent_label": "rebate-details",
+    "prompt_text": "Aggregate total rebate paid by Distributor across all agreements.",
+    "name": "Calculate total rebate value per distributor",
+    "workflow_file": "workflows/rebate-details.csv",
+    "created_at": "2025-09-17 23:26:40.574177",
+    "updated_at": "2025-09-17 23:26:40.574178"
+  },
+  {
+    "id": 86,
+    "agent_label": "rebate-details",
+    "prompt_text": "Compare allocated rebates vs. actual savings achieved across agreements.",
+    "name": "Compare rebate allocated vs. savings achieved",
+    "workflow_file": "workflows/rebate-details.csv",
+    "created_at": "2025-09-17 23:26:40.574178",
+    "updated_at": "2025-09-17 23:26:40.574178"
+  },
+  {
+    "id": 87,
+    "agent_label": "rebate-details",
+    "prompt_text": "List agreements where reported savings is zero or negative despite rebate allocation.",
+    "name": "Highlight agreements with zero or negative savings",
+    "workflow_file": "workflows/rebate-details.csv",
+    "created_at": "2025-09-17 23:26:40.574179",
+    "updated_at": "2025-09-17 23:26:40.574179"
+  },
+  {
+    "id": 88,
+    "agent_label": "rebate-details",
+    "prompt_text": "Rank materials by highest rebate paid per unit.",
+    "name": "List materials with highest rebate value per unit",
+    "workflow_file": "workflows/rebate-details.csv",
+    "created_at": "2025-09-17 23:26:40.574180",
+    "updated_at": "2025-09-17 23:26:40.574180"
+  },
+  {
+    "id": 89,
+    "agent_label": "rebate-details",
+    "prompt_text": "Identify agreements where ZEAC price is greater than the adjusted final price.",
+    "name": "Identify agreements where ZEAC price exceeds final price",
+    "workflow_file": "workflows/rebate-details.csv",
+    "created_at": "2025-09-17 23:26:40.574180",
+    "updated_at": "2025-09-17 23:26:40.574181"
+  },
+  {
+    "id": 90,
+    "agent_label": "rebates",
+    "prompt_text": "List all rebate agreements that are expired, inactive, or missing valid-to dates.",
+    "name": "Identify expired or inactive rebate agreements",
+    "workflow_file": "workflows/rebates.csv",
+    "created_at": "2025-09-17 23:26:40.574181",
+    "updated_at": "2025-09-17 23:26:40.574181"
+  },
+  {
+    "id": 91,
+    "agent_label": "rebates",
+    "prompt_text": "Identify duplicate rebate agreement numbers or agreements with conflicting quote references.",
+    "name": "Check for duplicate or conflicting agreement numbers",
+    "workflow_file": "workflows/rebates.csv",
+    "created_at": "2025-09-17 23:26:40.574182",
+    "updated_at": "2025-09-17 23:26:40.574182"
+  },
+  {
+    "id": 92,
+    "agent_label": "rebates",
+    "prompt_text": "Find rebate agreements missing Customer, Quote, or Material fields.",
+    "name": "Find agreements missing key fields like Quote or Customer",
+    "workflow_file": "workflows/rebates.csv",
+    "created_at": "2025-09-17 23:26:40.574183",
+    "updated_at": "2025-09-17 23:26:40.574183"
+  },
+  {
+    "id": 93,
+    "agent_label": "rebates",
+    "prompt_text": "Flag agreements where Material Rebate Rate exceeds policy threshold of 10%.",
+    "name": "Analyze rebate rates exceeding allowed policy thresholds",
+    "workflow_file": "workflows/rebates.csv",
+    "created_at": "2025-09-17 23:26:40.574183",
+    "updated_at": "2025-09-17 23:26:40.574184"
+  },
+  {
+    "id": 94,
+    "agent_label": "rebates",
+    "prompt_text": "Check that all rebate accruals occurred within the agreement's validity period.",
+    "name": "Check alignment between agreement validity and transaction dates",
+    "workflow_file": "workflows/rebates.csv",
+    "created_at": "2025-09-17 23:26:40.574184",
+    "updated_at": "2025-09-17 23:26:40.574184"
+  },
+  {
+    "id": 95,
+    "agent_label": "rebates",
+    "prompt_text": "List active agreements with no associated rebate transactions or shipped quantity.",
+    "name": "Detect agreements marked active but not linked to shipped transactions",
+    "workflow_file": "workflows/rebates.csv",
+    "created_at": "2025-09-17 23:26:40.574185",
+    "updated_at": "2025-09-17 23:26:40.574185"
+  },
+  {
+    "id": 96,
+    "agent_label": "rebates",
+    "prompt_text": "Aggregate total rebate paid by Distributor across all agreements.",
+    "name": "Calculate total rebate value per distributor",
+    "workflow_file": "workflows/rebates.csv",
+    "created_at": "2025-09-17 23:26:40.574186",
+    "updated_at": "2025-09-17 23:26:40.574186"
+  },
+  {
+    "id": 97,
+    "agent_label": "rebates",
+    "prompt_text": "Compare allocated rebates vs. actual savings achieved across agreements.",
+    "name": "Compare rebate allocated vs. savings achieved",
+    "workflow_file": "workflows/rebates.csv",
+    "created_at": "2025-09-17 23:26:40.574186",
+    "updated_at": "2025-09-17 23:26:40.574187"
+  },
+  {
+    "id": 98,
+    "agent_label": "rebates",
+    "prompt_text": "List agreements where reported savings is zero or negative despite rebate allocation.",
+    "name": "Highlight agreements with zero or negative savings",
+    "workflow_file": "workflows/rebates.csv",
+    "created_at": "2025-09-17 23:26:40.574187",
+    "updated_at": "2025-09-17 23:26:40.574187"
+  },
+  {
+    "id": 99,
+    "agent_label": "rebates",
+    "prompt_text": "Rank materials by highest rebate paid per unit.",
+    "name": "List materials with highest rebate value per unit",
+    "workflow_file": "workflows/rebates.csv",
+    "created_at": "2025-09-17 23:26:40.574188",
+    "updated_at": "2025-09-17 23:26:40.574188"
+  },
+  {
+    "id": 100,
+    "agent_label": "rebates",
+    "prompt_text": "Identify agreements where ZEAC price is greater than the adjusted final price.",
+    "name": "Identify agreements where ZEAC price exceeds final price",
+    "workflow_file": "workflows/rebates.csv",
+    "created_at": "2025-09-17 23:26:40.574188",
+    "updated_at": "2025-09-17 23:26:40.574189"
+  },
+  {
+    "id": 101,
+    "agent_label": "rebates",
+    "prompt_text": "Rank customers by total rebate-linked quantity shipped.",
+    "name": "Identify customers with the highest shipped rebate quantities",
+    "workflow_file": "workflows/rebates.csv",
+    "created_at": "2025-09-17 23:26:40.574189",
+    "updated_at": "2025-09-17 23:26:40.574190"
+  },
+  {
+    "id": 102,
+    "agent_label": "rebates",
+    "prompt_text": "Calculate average rebate per unit by Product Family.",
+    "name": "Calculate average rebate per unit by product family",
+    "workflow_file": "workflows/rebates.csv",
+    "created_at": "2025-09-17 23:26:40.574190",
+    "updated_at": "2025-09-17 23:26:40.574191"
+  },
+  {
+    "id": 103,
+    "agent_label": "rebates",
+    "prompt_text": "List materials with different rebate rates across multiple agreements.",
+    "name": "Detect materials with inconsistent rebate rates across agreements",
+    "workflow_file": "workflows/rebates.csv",
+    "created_at": "2025-09-17 23:26:40.574191",
+    "updated_at": "2025-09-17 23:26:40.574192"
+  },
+  {
+    "id": 104,
+    "agent_label": "rebates",
+    "prompt_text": "Group total savings by FY QTR and show rebate contribution trends.",
+    "name": "Group savings by fiscal quarter",
+    "workflow_file": "workflows/rebates.csv",
+    "created_at": "2025-09-17 23:26:40.574192",
+    "updated_at": "2025-09-17 23:26:40.574192"
+  },
+  {
+    "id": 105,
+    "agent_label": "rebates",
+    "prompt_text": "List worst-case allocated rebates by Customer and Agreement.",
+    "name": "Rank worst-case rebates by agreement or customer",
+    "workflow_file": "workflows/rebates.csv",
+    "created_at": "2025-09-17 23:26:40.574193",
+    "updated_at": "2025-09-17 23:26:40.574193"
+  },
+  {
+    "id": 106,
+    "agent_label": "rebates",
+    "prompt_text": "Compare allocated rebate and final pricing per material for anomalies.",
+    "name": "Compare allocated rebate vs. final price per material",
+    "workflow_file": "workflows/rebates.csv",
+    "created_at": "2025-09-17 23:26:40.574194",
+    "updated_at": "2025-09-17 23:26:40.574195"
+  },
+  {
+    "id": 107,
+    "agent_label": "rebates",
+    "prompt_text": "Track quarterly rebate volume growth per customer.",
+    "name": "Track rebate volume growth by customer over time",
+    "workflow_file": "workflows/rebates.csv",
+    "created_at": "2025-09-17 23:26:40.574195",
+    "updated_at": "2025-09-17 23:26:40.574196"
+  }
+]

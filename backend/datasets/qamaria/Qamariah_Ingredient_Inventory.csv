@@ -1,0 +1,21 @@
+Ingredient,CurrentQty,ReorderPoint,SafetyStock,UnitOfMeasure
+Espresso Shots,20.25,8.1,6.08,units
+Steamed Milk,18.28,7.31,5.48,lbs
+Cardamom,29.07,11.63,8.72,lbs
+Cinnamon,43.93,17.57,13.18,lbs
+Matcha Powder,49.43,19.77,14.83,lbs
+Sugar,32.58,13.03,9.77,lbs
+Frothed Milk,13.58,5.43,4.07,lbs
+Pistachio Syrup,37.15,14.86,11.14,lbs
+Chocolate Syrup,29.55,11.82,8.87,lbs
+Cocoa Powder,36.22,14.49,10.87,lbs
+Finely Ground Coffee,20.88,8.35,6.26,lbs
+Water,10.13,4.05,3.04,lbs
+Hot Water,38.75,15.5,11.62,lbs
+Cold Water,39.41,15.76,11.82,lbs
+Cold Milk,32.15,12.86,9.64,lbs
+Ice,39.24,15.7,11.77,units
+Black Tea,34.93,13.97,10.48,lbs
+Qishr (cascara),24.46,9.78,7.34,lbs
+Medium Roast Coffee,12.32,4.93,3.7,lbs
+Coffee,43.52,17.41,13.06,lbs
